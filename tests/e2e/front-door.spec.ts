@@ -46,19 +46,24 @@ function seedAllStars(): string {
 }
 
 /** Press Tab until focus lands on `selector` — the REAL walk (the a11y
- *  spec's discipline: an audit that cheats with focus() audits nothing). */
+ *  spec's discipline: an audit that cheats with focus() audits nothing).
+ *  ONE page round-trip per stop (name + hit test in a single evaluate):
+ *  on the furnished six-set door every evaluate waits on a rendered
+ *  frame, and the 8→9 program's own budget note (Lane F1) measures the
+ *  doubled wait as the thing that starves the walk on a saturated
+ *  runner. The walk itself is the law — same Tab, same stops, same
+ *  names, half the wall. */
 async function tabTo(page: import('@playwright/test').Page, selector: string, max = 60): Promise<string[]> {
   const seen: string[] = []
   for (let i = 0; i < max; i++) {
     await page.keyboard.press('Tab')
-    const name = await page.evaluate(() => {
+    const { name, hit } = await page.evaluate((s) => {
       const a = document.activeElement
-      if (!a || a === document.body) return 'body'
-      if (a.id) return `#${a.id}`
-      return a.tagName.toLowerCase()
-    })
+      const n = !a || a === document.body ? 'body' : a.id ? `#${a.id}` : a.tagName.toLowerCase()
+      return { name: n, hit: !!a && a.matches(s) }
+    }, selector)
     seen.push(name)
-    if (await page.evaluate((s) => document.activeElement?.matches(s) ?? false, selector)) return seen
+    if (hit) return seen
     if (name === 'body' && seen.filter((n) => n === 'body').length > 3) break
   }
   throw new Error(`tab walk never reached ${selector}: ${seen.join(' → ')}`)
@@ -89,6 +94,11 @@ test.describe('the front door — the bare route is the house', () => {
     // six-set page blocks on the frame; on a shared runner that is ~4× the
     // pre-furnishing cost. The ASSERTIONS are untouched — names, ring,
     // bytes, Enter; only the wall clock was re-measured.
+    test.setTimeout(240_000) // (h4, stated budget not law): the door's own
+    // walk grew SIX sandbox stops (free is one hop now) on top of the
+    // furnished ~4× — under a saturated runner a keyboard.press alone can
+    // wait a frame; 90 s stopped being the honest wall here (loop-four CI
+    // shard). The law asserted below is the same, unweakened.
     await page.addInitScript(seedAllStars())
     await page.goto('/?boot=house')
     await page.waitForFunction(() => typeof (window as any).__gwHouseState === 'function', undefined, { timeout: 60_000 })
