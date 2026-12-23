@@ -1507,8 +1507,38 @@ sig = "8fedc4281132602b"
 
 [[bindings]]
 doc = "docs/vault/Modules/hazards.md"
-target = "src/physics/car.ts"
-sig = "371ef988b99714db"
+target = "src/feel/run.ts#RunResult"
+sig = "d34a1eae13cd6100"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/feel/run.ts#SimOpts"
+sig = "e2530d734a388edd"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/physics/car.ts#GripField"
+sig = "adc44745148da670"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/physics/car.ts#WheelSupport"
+sig = "3aa6e6aa47f3ee31"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/physics/car.ts#applyRollingResistance"
+sig = "b59c33fa00d832f7"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/physics/car.ts#carStep"
+sig = "16e2adcdc2f4920f"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/track/spline.ts#ColliderDescLike"
+sig = "e3d42c956f168bea"
 
 [[bindings]]
 doc = "docs/vault/Modules/hazards.md"
@@ -1517,13 +1547,63 @@ sig = "c574d75a051da4fc"
 
 [[bindings]]
 doc = "docs/vault/Modules/hazards.md"
-target = "src/world/world.ts"
-sig = "4d65138cf18983db"
+target = "src/world/hazards.ts#CuboidHazardData"
+sig = "bd24b0197f3389a7"
 
 [[bindings]]
 doc = "docs/vault/Modules/hazards.md"
-target = "tests/unit/hazards.test.ts"
-sig = "be1d9f07e84f7b87"
+target = "src/world/hazards.ts#CuboidShape"
+sig = "ae84d753d6efbf3f"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/world/hazards.ts#HazardField"
+sig = "e8b2547ae259614a"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/world/hazards.ts#HazardZone"
+sig = "4ff82bf6084020a3"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/world/hazards.ts#WET_ZONE_HALF_HEIGHT"
+sig = "449a17bdc2c0ef10"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/world/hazards.ts#WetPatchData"
+sig = "73d9a9e84d78d6c0"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/world/hazards.ts#zoneFromHazard"
+sig = "0f88342c44e1c09c"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/world/hazards.ts#zonesFromLevel"
+sig = "db20aa3a4b14fc53"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/world/levels/kitchen01.level.ts#WetPatch"
+sig = "d2b4098198700911"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/world/levels/kitchen04.level.ts"
+sig = "da875112f4171ecb"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/world/levels/kitchen04.level.ts#wetPatch"
+sig = "baab35f673ea29f3"
+
+[[bindings]]
+doc = "docs/vault/Modules/hazards.md"
+target = "src/world/world.ts#WorldState"
+sig = "35da89352531a642"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
@@ -3552,8 +3632,8 @@ sig = "1f56fb7aecc5ae37"
 
 [[bindings]]
 doc = "docs/vault/Modules/sound.md"
-target = "src/boot.ts"
-sig = "e30755d5fc68eb1e"
+target = "src/boot.ts#bootGame"
+sig = "cb12a6a91d8ca463"
 
 [[bindings]]
 doc = "docs/vault/Modules/sound.md"
@@ -3562,8 +3642,38 @@ sig = "86753621e0cfc51b"
 
 [[bindings]]
 doc = "docs/vault/Modules/sound.md"
-target = "src/save/save.ts"
-sig = "d5caa09b5262a959"
+target = "src/juice/layer.ts#zoneAt"
+sig = "42b1c135d82584d1"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/pages/house.ts#bootHouse"
+sig = "cb09239b2dbf045d"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/pages/runEnd.ts#RunEnd"
+sig = "b7cd2afa99018c6e"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/save/save.ts#SaveSettings"
+sig = "93ca9933e6e9e268"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/save/save.ts#SoundSettings"
+sig = "9ffc511b321c15a4"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/save/save.ts#createBuildAutosave"
+sig = "6c0ab085f1baf387"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/save/save.ts#saveSave"
+sig = "0ae4bf04718b9614"
 
 [[bindings]]
 doc = "docs/vault/Modules/sound.md"
@@ -3572,28 +3682,228 @@ sig = "6376e2a216661aa6"
 
 [[bindings]]
 doc = "docs/vault/Modules/sound.md"
-target = "src/sound/sound.ts"
-sig = "1c1608bfb5474b24"
+target = "src/sound/bus.ts#MASTER_CEILING"
+sig = "c17bd5c813efb1d4"
 
 [[bindings]]
 doc = "docs/vault/Modules/sound.md"
-target = "src/sound/voices.ts"
-sig = "85931ec2ef7f2c4a"
+target = "src/sound/bus.ts#makeRoom"
+sig = "1ded7c7cf4e8fe74"
 
 [[bindings]]
 doc = "docs/vault/Modules/sound.md"
-target = "tests/e2e/save-volume.spec.ts"
-sig = "033ba03754d1bc71"
+target = "src/sound/bus.ts#renderAllVoices"
+sig = "6c3da40c9e1f8f18"
 
 [[bindings]]
 doc = "docs/vault/Modules/sound.md"
-target = "tests/e2e/sound.spec.ts"
-sig = "128d449ad91b6506"
+target = "src/sound/bus.ts#renderVoice"
+sig = "e6107a372af0d6db"
 
 [[bindings]]
 doc = "docs/vault/Modules/sound.md"
-target = "tests/unit/sound.test.ts"
-sig = "fc98edbbe806f84d"
+target = "src/sound/mount.ts"
+sig = "f733f01f728d12e3"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/mount.ts#mountSound"
+sig = "8fb8918c245d95db"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#BEDS"
+sig = "6b6f9b92b64719a2"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#FrameSample"
+sig = "a0659eb7dbd86693"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#ROLL_TONE"
+sig = "2d9cbc63713a52bb"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#RunSummary"
+sig = "08389cda59c80d25"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#SOUND"
+sig = "2398f62617e95d19"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#SoundEngine"
+sig = "fb9a447049618018"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#SoundOptions"
+sig = "83b00c3715ae939f"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#createSound"
+sig = "450113a54db51756"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#hazardContactVoice"
+sig = "4e6af47b64e430f3"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#surfaceForContact"
+sig = "b4dd73fb75451769"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#surfaceForSet"
+sig = "2606af7ef3fb4024"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/sound.ts#upAxisYOfQuat"
+sig = "3c2a85143657d7b4"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#LAND_SHAPE"
+sig = "b19c23c7961174c8"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#VOICE_GAIN"
+sig = "c1ff133147ef6a62"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#VOICE_NAMES"
+sig = "5d2e49cf7bb84037"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#bird"
+sig = "ff02f79a11dadff1"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#blipPlace"
+sig = "075c86877776d687"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#blipUndo"
+sig = "f16a50c5c3baa3d9"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#chime"
+sig = "fbf749fc34beb79a"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#cup"
+sig = "678036a3ef824b49"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#hazard"
+sig = "e35c3747e6bf2025"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#hum"
+sig = "a3bc313a250eaee2"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#land"
+sig = "7a1c13d360868159"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#launch"
+sig = "0e29cf20e125ad74"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#magnet"
+sig = "698585d34608435c"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#mulberry32"
+sig = "13e79c28b2539629"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#oil"
+sig = "67cb824bedef61c0"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#ring"
+sig = "52d881db9c6c52ad"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#room"
+sig = "4a9d27ac59fedbbd"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#snap"
+sig = "8debba48d184fa10"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#splash"
+sig = "4bb0780291d78bb3"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#startRoll"
+sig = "ecda93fe2713afb7"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#startRoomBed"
+sig = "7be9480f6c5ed62b"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#tick"
+sig = "2407f7037b0fd858"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#victory"
+sig = "326f6d964e008ff9"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#whirl"
+sig = "494e53b03abfbe16"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/sound/voices.ts#whoosh"
+sig = "822f65c0432a8c69"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/ui/builder.ts#BuilderOptions"
+sig = "946c0ea892157040"
+
+[[bindings]]
+doc = "docs/vault/Modules/sound.md"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"

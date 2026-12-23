@@ -10,7 +10,8 @@ tags: [module, sound]
 
 ## What it does
 
-`src/sound/` is three files and a firewall. `src/sound/voices.ts` holds every voice as a pure scheduling
+`src/sound/` is four files and a firewall: the three here, and the page-facing `mount.ts` (see SOUND AT
+THE DOOR). `src/sound/voices.ts` holds every voice as a pure scheduling
 function over a `BaseAudioContext`: `VOICE_GAIN` (the per-voice design ceiling table, nothing above 0.5),
 `VOICE_NAMES`, the seeded PRNG `mulberry32` behind every noise buffer (so offline renders repeat), and the
 voice functions — `launch` click, the sustained `startRoll` noise voice, piece `snap`, loop `ring` ping, cup
@@ -20,7 +21,7 @@ on the function), the new-best-only `victory` arpeggio, `blipPlace` / `blipUndo`
 into a gentle `DynamicsCompressor` limiter, plus the convolver-free room in `makeRoom` (two damped combs →
 two allpasses → tone) — and the loudness harness `renderVoice` / `renderAllVoices`, which render any voice
 offline THROUGH that same chain and return measured peak and DC. `src/sound/sound.ts` is `SoundEngine`
-(factory `createSound`): the AudioContext is constructed ONLY inside `unlock()`, which boot calls from the
+(factory `createSound`): the AudioContext is constructed ONLY inside `unlock()`, which `mountSound` calls from the
 first real gesture (autoplay policy); before that every method is a no-op, and a context that refuses to
 start makes the engine `deaf`, never a crash. Mute and volume persist as `settings.sound`
 (`SoundSettings` in `src/save/save.ts`) — an optional settings key, no schema bump, no migrade, the same
@@ -38,7 +39,7 @@ THE DETERMINISM FIREWALL (the stage-5 rule): nothing under `src/world`, `src/phy
 `src/camera` imports `src/sound`, and nothing there is imported BY it — the import graph is hard-asserted
 in `tests/unit/sound.test.ts`, so there is no call path from `World.step` into an audio node. Every sound
 enters through a call at a boot/UI hook: the launch button, an edit burst edge in `builder.onChange`, the
-Place/Remove buttons, and the terminal-edge block in `src/boot.ts` (which hands `finishRun` exactly the
+Place/Remove buttons, and the terminal edge, `onRunEnd` in `src/pages/runEnd.ts` (which hands `finishRun` exactly the
 fields the result panel prints — status, stars, new-best, hazard tally). The two continuous sounds read
 only what the SCREEN renders: the car mesh's own on-screen speed (position delta / wall dt, fed to the roll
 at ≤ 20 Hz by the engine's throttle — `SOUND.ROLL_UPDATE_HZ`, never per frame, never per step) and the
@@ -58,8 +59,8 @@ the grip dip the HUD's `hazardsTouched` tally already counts — `hazardContactV
 the authored zone id in plain data (splash-patch-film-sprawl→splash, oil-stain-shop→oil, magnet→magnet,
 whirl→whirl; the magnet/whirlpool slots ship loudness-ratified for zones the Level Designer has not
 authored yet), so rolling through the splash no longer mutes exactly as the visual goes wet. The roll
-voice is finally SURFACE-HONEST at its cheapest: `SoundEngine.setSurface(setId)` (called at level boot
-beside `setBed`) scales the two roll cutoffs once per room (`ROLL_TONE` — porcelain hisses brighter than
+voice is finally SURFACE-HONEST at its cheapest: `SoundEngine.setSurface(setId)` (called beside
+`setBed`: at mount, and in the house whenever the room changes) scales the two roll cutoffs once per room (`ROLL_TONE` — porcelain hisses brighter than
 concrete), never per frame. All five voices are event voices under the same `RUN_VOICE_CAP` guard; the
 landing THUD survives reduced motion (a thud is not a motion).
 
@@ -98,23 +99,22 @@ rides the pagehide edge exactly like the build autosave).
 
 **The sound firewall is now a HOUSING law, not a boot law: nothing outside `src/sound/` may import
 anything sim-touching, and the sim stays sound-free.** `src/sound/mount.ts` is the one page-facing
-module — it owns the AudioContext unlock gesture (`document`+`window` pointer/key capture, the
+module — it owns the AudioContext unlock gesture (`window` pointer/key capture, the
 `#gw-sound` wrap, the visibility auto-pause, the `window.__gwSound` seam) and BOTH mounts call it:
 `bootGame` exactly where the inline block used to sit, `bootHouse` beside its camera. A static test
 walks the RESOLVED import graph of every `src/sound/*.ts` — every page-layer import must land inside
 the folder — which `src/boot.ts` alone could not see while `house.ts` pulled sim paths (mutation-
 proved: one injected `import … from '../physics/sim.ts'` in `mount.ts` turns
-`tests/unit/sound.test.ts` red). The sim never imports sound anywhere: the house's `probeStep` only
-READS its own crane quaternion (`upAxisYOfQuat`) and hands numbers to `SoundEngine`.
+`tests/unit/sound.test.ts` red). The sim never imports sound anywhere: the house's `soundFrame` only
+READS the car's position and quaternion (`upAxisYOfQuat`) and hands numbers to `SoundEngine`.
 
-**Where the sound comes from at the door (the law the page enforces):** the LAUNCH VOICE rides the
-`beginRun`/`finishRun` calls around `HouseController.step`; the ROLL VOICE tracks the parcel-in-hand —
-`screenSpeed` from the crane's position delta (≤ 20 Hz, a pure read of the state the camera already
-samples) and `upY` from the crane's own up axis, so the wobble is the crane's lean and the camera's
-wobble law is untouched. Room beds switch where parcels CROSS (`probeStep`'s crossing edges: the
-launch mints the addressed room's bed, catch releases it, the terminal room runs `startRoomBed` once —
-its `hasRoomBed` re-entry guard holds because the engine's `bed` NAME moved at catch); the idle bed is
-`kitchen` at the address-free home page and `porch` when a room is addressed. `setBed` stops only the
+**Where the sound comes from at the door (all of it in `src/pages/house.ts`):** `launchRun` fires the
+LAUNCH VOICE and `beginRun`, and opens on the garage's bed and surface. The ROLL VOICE follows the car:
+`screenSpeed` from its position delta (≤ 20 Hz, a pure read of drawn state) and `upY` from its own up
+axis. Room beds switch where parcels CROSS: each approval in `probeStep` sets that room's bed and roll
+surface. The terminal edge calls `finishRun` with the outcome fields only and hands the bed back to the
+open window's room, or else to the idle bed: the deep-linked room, `kitchen` on the home route, `porch`
+on the addressed house page. Opening a window while idle moves the bed there too. `setBed` stops only the
 bed voice (`stopBedVoices`, the sibling of `stopBed`) so a room crossing MID-RUN never cuts the roll
 voice. `state()` now reports `bed` (the silent-voice law says a resting room bed is audible NOWHERE —
 the e2e test reads the name, never a volume).
@@ -122,8 +122,8 @@ the e2e test reads the name, never a volume).
 **The premise beat is the one silence, and it unlocks the room.** `?boot=house&premise=1&sound=on`
 holds the engine out of the scene — nothing is constructed, the chip sleeps — AND swallows the unlock
 gesture (an autoplay-blocked context created inside the beat would start the whole film with sound,
-which is the silence's own spec). When the beat ENDS the swallowed gesture replays into
-`mountSound({ viaGesture })`: the same pointer path `unlock()` takes from a real click, so the film's
+which is the silence's own spec). When the beat ENDS on the player's own gesture, `mountTheDoorSound`
+mounts the engine and replays that gesture into `unlock()` (a beat that ends by itself leaves the unlock to the next gesture): the same pointer path `unlock()` takes from a real click, so the film's
 one click is what opens the room — and exactly one AudioContext is ever constructed (the tour hand-off
 proves it: the premise page builds its sound once, and `?boot=house` alone never double-unlocks).
 

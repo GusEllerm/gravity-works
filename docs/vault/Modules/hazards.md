@@ -88,9 +88,15 @@ for Level Designer review.
 REVIEWED (L04 learnability pass, Playtest G): the placement stands — the
 learnability pass moved no geometry and no hazard data, only the tray (the
 spare `straight` came out; the tray is now the par line's exact multiset).
-The reviewed card states the anchored truth: no line a player can
-BUILD touches the zone (the sink is flown), so the zone's in-game role is
-the drip TELLS and its grip physics live in the probe replay.
+
+CORRECTED (stage-4 K4 tap-wall pass, Playtest R; the measurements are in
+`src/world/levels/kitchen04.level.ts`): the claim that no line a player can
+build touches the zone held only for the lines that FLY the sink. 10 of the
+24 whole-tray orders stand a deck across the sink's near half and roll
+through the zone (grip 0.5 for 0.11–0.29 s). All of them still finish, at
+2.53–2.61 s, and one 3-piece order (`gapLip→straight→landing`) finishes wet
+where it fell dry. So the patch tells and costs nothing on this tray; its
+grip physics are still measured on the probe.
 
 ## Guarded by
 
