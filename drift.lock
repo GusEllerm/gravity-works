@@ -2,28 +2,38 @@ version = 1
 
 [[bindings]]
 doc = "docs/vault/Concepts/CI Pixel Truth.md"
-target = "tests/e2e/visual.spec.ts"
-sig = "99523cb6d5c59591"
-
-[[bindings]]
-doc = "docs/vault/Concepts/CI Pixel Truth.md"
-target = "tests/visual/darwin/shell-kitchen01-idle.png"
-sig = "e8641957ce51b4d2"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Chain.md"
-target = "scripts/gen-pars.mjs"
-sig = "8ac21bf68e36431d"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Chain.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = ".github/workflows/ci.yml"
+sig = "0846c0a446cd4788"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Chain.md"
 target = "src/save/daily.ts"
 sig = "2ea9ef449cfe5edc"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Chain.md"
+target = "src/save/daily.ts#dailyLinkLine"
+sig = "1b752a179ce85806"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Chain.md"
+target = "src/save/records.ts#PersonalRecords"
+sig = "044fc5de7249c11d"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Chain.md"
+target = "src/save/save.ts#SaveSettings"
+sig = "93ca9933e6e9e268"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Chain.md"
+target = "src/share/chain.ts#chainRankLine"
+sig = "bcc20279d107d430"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Chain.md"
+target = "src/share/chain.ts#cupGoalFromBuild"
+sig = "37cd854c34d32a24"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Chain.md"
@@ -32,28 +42,28 @@ sig = "4abd0065309ac032"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Chain.md"
+target = "src/share/share.ts#parOfRun"
+sig = "cdb22c6ecc2678fd"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Chain.md"
 target = "src/ui/levelselect.ts"
 sig = "5978237f128276a1"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Chain.md"
-target = "src/ui/result.ts"
-sig = "cd7b8d2f177f37a7"
+target = "src/ui/levelselect.ts#createLinesTab"
+sig = "3c5cecdc216cbfd4"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Chain.md"
-target = "tests/e2e/chain.spec.ts"
-sig = "b4bb683eedf7ebcf"
+target = "src/ui/result.ts#verdictLine"
+sig = "14b221a4c54e93c7"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Chain.md"
-target = "tests/e2e/ghost-purity.spec.ts"
-sig = "5380ab46aebc4875"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Chain.md"
-target = "tests/e2e/lineage.spec.ts"
-sig = "cb4f8033ba3bbd3a"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Chain.md"
@@ -61,19 +71,9 @@ target = "tests/fixtures/share-v1.json"
 sig = "1f56fb7aecc5ae37"
 
 [[bindings]]
-doc = "docs/vault/Concepts/Chain.md"
-target = "tests/unit/chain.test.ts"
-sig = "5d041314a5ab7538"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Chain.md"
-target = "tests/unit/share-v1.test.ts"
-sig = "a073aabab12a4fec"
-
-[[bindings]]
 doc = "docs/vault/Concepts/Freeplay Exploration.md"
-target = "src/pages/farewell.ts"
-sig = "158b37f69e015184"
+target = "src/boot.ts#initialBuild"
+sig = "f21b6296cc2e784f"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Freeplay Exploration.md"
@@ -82,38 +82,103 @@ sig = "4729a6ad2b71b866"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Freeplay Exploration.md"
-target = "tools/tally-sweep.mjs"
-sig = "f32bf0920290a276"
+target = "src/save/daily.ts#dailySeed"
+sig = "34c10851033be151"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Freeplay Exploration.md"
+target = "src/save/save.ts#SaveSettings"
+sig = "93ca9933e6e9e268"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Freeplay Exploration.md"
+target = "src/track/pieces.ts#captureVolume"
+sig = "73d508a407321f5e"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Freeplay Exploration.md"
+target = "src/ui/advice.ts#moveHintFor"
+sig = "949f2162f6818415"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Freeplay Exploration.md"
+target = "src/world/campaign.ts#CAMPAIGN_LADDER"
+sig = "7142c1df76dc4502"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Freeplay Exploration.md"
+target = "src/world/campaign.ts#dailyBoardId"
+sig = "a507219064e99e7f"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Freeplay Exploration.md"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "docs/vault/Modules/feel.md"
-sig = "e4e17cd7588ac713"
+target = "src/boot.ts#initialBuild"
+sig = "f21b6296cc2e784f"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "scripts/gen-pars.mjs"
-sig = "8ac21bf68e36431d"
+target = "src/boot.ts#nextLevelId"
+sig = "c66d8401469070d4"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "scripts/k02-order-table.mjs"
-sig = "13a06e7113590690"
+target = "src/boot.ts#trayParityBuild"
+sig = "ff81a93b2dcf0503"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "scripts/porch05-order-table.mjs"
-sig = "170eb62ef3c78b6e"
+target = "src/dev/scenes/garden.ts#sprinkler"
+sig = "a52e8ba5188693f2"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "src/boot.ts"
-sig = "0dfeaf8ad6e0eb41"
+target = "src/feel/kittrack.ts#KitRig"
+sig = "067cbac0e6068542"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "src/pages/farewell.ts"
-sig = "158b37f69e015184"
+target = "src/pages/farewell.ts#FarewellOptions"
+sig = "b869c1eb15874fb2"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/pages/farewell.ts#FarewellRoom"
+sig = "6f01ce6ff7c072f8"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/pages/farewell.ts#farewellTally"
+sig = "ac38d564abc3e55e"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/pages/mount.ts#setPlacementGuard"
+sig = "ce074416d839bfbc"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/physics/car.ts#GripField"
+sig = "adc44745148da670"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/physics/car.ts#WheelSupport"
+sig = "3aa6e6aa47f3ee31"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/physics/car.ts#carStep"
+sig = "16e2adcdc2f4920f"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/physics/sim.ts#SIM_SCALE"
+sig = "78eb2f89e854ebf5"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
@@ -122,8 +187,18 @@ sig = "6485563f5203b12f"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
+target = "src/replay/replay.ts#replayRun"
+sig = "e99531fcd9de806e"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
 target = "src/save/daily.ts"
 sig = "2ea9ef449cfe5edc"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/save/daily.ts#dailySeed"
+sig = "34c10851033be151"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
@@ -132,18 +207,38 @@ sig = "bfd26cd5fd6a2a77"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
+target = "src/sets/bedroom/data.ts#DRAWER_SOCKET_FRAMES"
+sig = "60bcae2f0ac1b746"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/sets/bedroom/data.ts#LAMP"
+sig = "9d154956e067b093"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
 target = "src/sets/garage/data.ts"
 sig = "572501334c383f09"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "src/sets/garage/index.ts"
-sig = "45d408a0865261e8"
+target = "src/sets/garage/data.ts#STAIN"
+sig = "94681f1bc3ad8086"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
 target = "src/sets/garden/data.ts"
 sig = "85fea3da970c0e69"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/sets/garden/data.ts#PIPE_SOCKET_FRAMES"
+sig = "27df93adab86a22f"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/sets/kitchen/data.ts#BOWL_SOCKET_FRAMES"
+sig = "7de9c1273a8561eb"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
@@ -157,13 +252,58 @@ sig = "4abd0065309ac032"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
+target = "src/sound/bus.ts#Room"
+sig = "5eba017f0ff29639"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/track/build.ts#chain"
+sig = "835d9172f79d528f"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/track/snap.ts#fitSocket"
+sig = "15e649778decc54e"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
 target = "src/ui/advice.ts"
 sig = "cec34f4bfcbe5ea5"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "src/ui/builder.ts"
-sig = "fef0b629649d334c"
+target = "src/ui/advice.ts#levelTrayParams"
+sig = "4add44fe3d7cb959"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/ui/advice.ts#moveHintFor"
+sig = "949f2162f6818415"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/ui/advice.ts#playerPieceCount"
+sig = "9660ae4aede3f6a5"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/ui/builder.ts#Builder"
+sig = "fc6fbeaaf87a455e"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/ui/builder.ts#BuilderElements"
+sig = "0b2dc6c5b7e52e5a"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/ui/builder.ts#blockedRimGuards"
+sig = "0ced8457990dbf0c"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/ui/builder.ts#goalGuardFor"
+sig = "6ea93f0a54d1e064"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
@@ -172,8 +312,68 @@ sig = "dd4082020e29d4bb"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
+target = "src/ui/callouts.ts#PROP_CALLOUTS"
+sig = "3ed10ed0ae833472"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/ui/result.ts#physicsNote"
+sig = "a2b12a343753e828"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/campaign.ts"
+sig = "8cce90d8ad95a55e"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/campaign.ts#CAMPAIGN"
+sig = "7c60753dd7c2d996"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/campaign.ts#CAMPAIGN_LADDER"
+sig = "7142c1df76dc4502"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/campaign.ts#CampaignRoom"
+sig = "e233ea92008974b9"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/campaign.ts#campaignIndex"
+sig = "beaf46f3f031dbe6"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/campaign.ts#dailyBoardId"
+sig = "a507219064e99e7f"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/campaign.ts#levelUnlock"
+sig = "4130c722bb025ecc"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/campaign.ts#nextInCampaign"
+sig = "31a941382cbcb4f9"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/campaign.ts#previousInCampaign"
+sig = "16963854fdc63280"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
 target = "src/world/hazards.ts"
 sig = "c574d75a051da4fc"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/hazards.ts#HazardZone"
+sig = "4ff82bf6084020a3"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
@@ -182,8 +382,53 @@ sig = "315693f4a888dff9"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/level.ts#Level"
+sig = "a0f3d9be4e6b61bb"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
 target = "src/world/levels/bathroom01.level.ts"
 sig = "c0350a92ffc31013"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bathroom01.level.ts#BathroomLevel"
+sig = "682f46387e397281"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bathroom01.level.ts#DRAIN_GAP"
+sig = "0d22bb366af551ea"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bathroom01.level.ts#bathroomLevel"
+sig = "6ab635278803d14a"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bathroom01.level.ts#registerBathroom"
+sig = "19c1df4eca8d83a9"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bathroom01.level.ts#wetPatchOverSeam"
+sig = "c00ac5bade07c622"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bathroom02.level.ts"
+sig = "6a57d10650c8894f"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bathroom03.level.ts"
+sig = "7c502fe17d53b483"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bathroom04.level.ts"
+sig = "8aa2c9b7e51b10a5"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
@@ -192,8 +437,138 @@ sig = "11a9f03446ece42f"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bedroom01.level.ts#BedroomLevel"
+sig = "ef36cdb1741e0f94"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bedroom01.level.ts#bedroomLevel"
+sig = "5add7a1a2d311fc4"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bedroom01.level.ts#registerBedroom"
+sig = "1745dc505d19825b"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bedroom02.level.ts"
+sig = "53e00d7071d4f2c0"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bedroom02.level.ts#BEDROOM02_RAMP_ANGLE"
+sig = "78525f368deef65c"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bedroom02.level.ts#BEDROOM02_STRAIGHT"
+sig = "989e58f72db4ee71"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bedroom02.level.ts#PILLOW_SINK"
+sig = "742964410045a479"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bedroom02.level.ts#PLATEAU_STEP"
+sig = "20a3d8f7ddc3889a"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bedroom03.level.ts"
+sig = "0ac61532c7117c2a"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/bedroom04.level.ts"
+sig = "923fa3bba4a7542e"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/feeltrack.level.ts"
+sig = "fb06ede3e0b45cba"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/feeltrack.level.ts#FEELTRACK"
+sig = "a12120933c72298c"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/feeltrack.level.ts#startSocketOf"
+sig = "40b2d2a85a704dfd"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garage01.level.ts"
+sig = "6d967daae613e341"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garage01.level.ts#SHOP_GAP"
+sig = "748ab1c6384844fa"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garage02.level.ts"
+sig = "655d26e2ec32c5a4"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garage02.level.ts#garage02FloorBuild"
+sig = "8f8a9248fd5c4c71"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garage03.level.ts"
+sig = "5eabeadde0db0e4f"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garage04.level.ts"
+sig = "75abdd6e0173ccfd"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
 target = "src/world/levels/garden01.level.ts"
 sig = "2b6ce57e7cdf3c0b"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garden01.level.ts#BORE_GAP"
+sig = "43b8e99f4da058d6"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garden01.level.ts#GardenLevel"
+sig = "fb9ba0efb339f978"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garden01.level.ts#gardenLevel"
+sig = "94b56780f29566aa"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garden01.level.ts#registerGarden"
+sig = "9805af60ddb67acc"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garden02.level.ts"
+sig = "788ee97ff89202fa"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garden03.level.ts"
+sig = "ea090f0a1e772637"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/garden04.level.ts"
+sig = "770a1e93be788c50"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
@@ -207,8 +582,173 @@ sig = "98370b678f88aac8"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen01.level.ts#KITCHEN_GAP"
+sig = "895f43722f7d48b4"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen01.level.ts#KitchenLevel"
+sig = "9744cef00df5fc8e"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen01.level.ts#WetPatch"
+sig = "d2b4098198700911"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen01.level.ts#kitchenLevel"
+sig = "d0dc708559ca531e"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen01.level.ts#kitchenRamp"
+sig = "6de6cc143bf77dd7"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen01.level.ts#lay"
+sig = "dc251a0581239d6c"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen01.level.ts#registerKitchen"
+sig = "2a6fba55f8ab70cc"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen01.level.ts#startSocketFromBuild"
+sig = "56849f7ddda57e0f"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen02.level.ts"
+sig = "dbfd779012829819"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen03.level.ts"
+sig = "9754af97164bfada"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen03.level.ts#bowlSockets"
+sig = "d10c46c58a74c0ed"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen04.level.ts"
+sig = "da875112f4171ecb"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen04.level.ts#kitchen04GroundBuild"
+sig = "34b7a27f56dedec1"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen04.level.ts#wetPatch"
+sig = "baab35f673ea29f3"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
 target = "src/world/levels/kitchen05.level.ts"
 sig = "e123971bb17db1e4"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen05.level.ts#KITCHEN05_GAP"
+sig = "eb72a8f4b1072958"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen05.level.ts#SB_STRAIGHT"
+sig = "4bfd3d2d98fde87d"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/kitchen05.level.ts#kitchen05MidBoosterBuild"
+sig = "ac74bb66fc41b456"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch01.level.ts"
+sig = "0ffdd7d2c483b4cc"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch01.level.ts#PORCH_GEOM"
+sig = "2c8df2add3cb2b10"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch01.level.ts#PORCH_LIP"
+sig = "8b906c89bdc52355"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch01.level.ts#PORCH_SINK"
+sig = "120d338148963008"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch01.level.ts#PORCH_STEP"
+sig = "fafa9c87fd2b3613"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch01.level.ts#PORCH_STRAIGHT"
+sig = "dfe9b4bb47869972"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch01.level.ts#THRESHOLD_GAP"
+sig = "dbd7c3bed552f4fc"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch02.level.ts"
+sig = "271ce46821b86a68"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch02.level.ts#porch02DoorBuild"
+sig = "98be2e61bd02db28"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch03.level.ts"
+sig = "2aa2146d39396b5b"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch03.level.ts#porch03BounceBuild"
+sig = "63305e390aea5396"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch04.level.ts"
+sig = "ae00b5141dc13bf1"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch05.level.ts"
+sig = "fdf9227e66926fbc"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch05.level.ts#PORCH05_ID"
+sig = "547f1a45cef23bcf"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch05.level.ts#PORCH_SANDBOX_ID"
+sig = "61055fbc2cd9b2b3"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Levels.md"
+target = "src/world/levels/porch05.level.ts#porch05CatchFirstBuild"
+sig = "6326901621830b28"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
@@ -222,123 +762,163 @@ sig = "1e9d20acc5da789a"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/e2e/campaign.spec.ts"
-sig = "ec632ace702f8f1d"
+target = "src/world/setPlacement.ts#BATH_AXIS_OFFSET"
+sig = "d5539b180ed1f874"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/e2e/farewell.spec.ts"
-sig = "8c3e72f7dca77458"
+target = "src/world/setPlacement.ts#GARAGE_AXIS_OFFSET"
+sig = "66bf31b08611eb4d"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/e2e/goal-rung.spec.ts"
-sig = "ba809542ad5229a2"
+target = "src/world/setPlacement.ts#GARDEN_AXIS_OFFSET"
+sig = "cfd16de68c359be7"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/e2e/porch-finale.spec.ts"
-sig = "bcf41e0fe34902d1"
+target = "src/world/setPlacement.ts#PORCH_AXIS_OFFSET"
+sig = "da56f39ce2d0fcf3"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/e2e/program-voice.spec.ts"
-sig = "3c758e170fdc8d94"
+target = "src/world/setPlacement.ts#bathroomSetPlacement"
+sig = "028e4082fb6265c9"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/e2e/shell.spec.ts"
-sig = "e3af45be087e308b"
+target = "src/world/setPlacement.ts#bedroomSetPlacement"
+sig = "6099440270990bdb"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/e2e/stage6-encore-brevity.spec.ts"
-sig = "aaa266f6ea014cdd"
+target = "src/world/setPlacement.ts#garageSetPlacement"
+sig = "bf91d59bc34071e1"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/e2e/stage6-sandboxes.spec.ts"
-sig = "4227ab4424a058d4"
+target = "src/world/setPlacement.ts#gardenSetPlacement"
+sig = "e1be15001c851b20"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/bathroom-levels.test.ts"
-sig = "fb8de097120a8c96"
+target = "src/world/setPlacement.ts#porchSetPlacement"
+sig = "0732235f4946c296"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/bedroom-levels.test.ts"
-sig = "b18d8b61f39acad7"
+target = "src/world/stars.ts#ParsEntry"
+sig = "5071e97e7dc3cff0"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/boot-invariants.test.ts"
-sig = "f8c688f0055fa0f4"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/encore-stagger.test.ts"
-sig = "dd99ca93b3ba7b6a"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/garage-levels.test.ts"
-sig = "3fcc1e747da70370"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/garden-levels.test.ts"
-sig = "54cd7db6f57bd392"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/goal-guard.test.ts"
-sig = "2e1819c3db2b458a"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/kitchen-levels.test.ts"
-sig = "9c6d05daff1e0345"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/porch-guard.test.ts"
-sig = "299cabed4c4a66bf"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/porch-levels.test.ts"
-sig = "05ccd6489c396eaa"
-
-[[bindings]]
-doc = "docs/vault/Concepts/Levels.md"
-target = "tests/unit/set-wiring.test.ts"
-sig = "1c20018312f789f9"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Concepts/Performance.md"
-target = "tests/e2e/perf-stage3.spec.ts"
-sig = "2648b709ac3796c8"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
-doc = "docs/vault/Concepts/Performance.md"
-target = "tests/e2e/perf.spec.ts"
-sig = "98fc5e4c1f3556f1"
+doc = "docs/vault/Concepts/Track Kit.md"
+target = "src/feel/kittrack.ts#KitRig"
+sig = "067cbac0e6068542"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Track Kit.md"
+target = "src/track/build.ts#Build"
+sig = "7d8b455a122d4117"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Track Kit.md"
+target = "src/track/pieces.ts#PieceDef"
+sig = "fe4ff2350bf4a8ff"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Track Kit.md"
+target = "src/track/pieces.ts#applyImpulse"
+sig = "b2d6803806238292"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Track Kit.md"
+target = "src/track/pieces.ts#captureVolume"
+sig = "73d508a407321f5e"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Track Kit.md"
+target = "src/track/spline.ts#TrackSpline"
+sig = "13dae0cf60813d81"
+
+[[bindings]]
+doc = "docs/vault/Concepts/Track Kit.md"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Home.md"
-target = "docs/vault/Reference/hash-atlas.json"
-sig = "8103abcc04701236"
+target = "src/boot.ts#LADDER"
+sig = "a91a48e3dab8983b"
 
 [[bindings]]
 doc = "docs/vault/Home.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/boot.ts#nextLevelId"
+sig = "c66d8401469070d4"
 
 [[bindings]]
 doc = "docs/vault/Home.md"
-target = "src/camera/build-camera.ts"
-sig = "97bc8bf7f213f2b6"
+target = "src/boot.ts#startBuildFor"
+sig = "3848c97ace230dab"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/camera/build-camera.ts#frameDeathHold"
+sig = "f1ba421d84a1ffd9"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/camera/run-camera.ts#RunCamera"
+sig = "b799ab4bdb3dc9c2"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/feel/feeltrack.ts#FEEL_DROP_HEIGHT"
+sig = "bf72abf38e7dc82c"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/juice/juice.ts#JuiceFeed"
+sig = "8fe92d29ea529cc8"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/pages/mount.ts#setCameraSolids"
+sig = "1b44fe43a51d952a"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/pages/runEnd.ts#RunEnd"
+sig = "b7cd2afa99018c6e"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/render/materials.ts#liquid"
+sig = "d060697d0764707d"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/render/post/index.ts"
+sig = "6a3d57438cbc86cd"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/save/save.ts#SAVE_VERSION"
+sig = "45539899aee48ee2"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/share/card.ts#ShareCardState"
+sig = "4936e8ae33c5d370"
 
 [[bindings]]
 doc = "docs/vault/Home.md"
@@ -347,18 +927,48 @@ sig = "b1c0158be9e7b094"
 
 [[bindings]]
 doc = "docs/vault/Home.md"
+target = "src/track/build.ts#goalExitJoinIndex"
+sig = "c2fe36af9b4ff4a1"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/track/build.ts#pullbackTargetIndex"
+sig = "cfd6f132b46df21c"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/track/build.ts#reify"
+sig = "ccfe589a4eac8ee2"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
 target = "src/ui/advice.ts"
 sig = "cec34f4bfcbe5ea5"
 
 [[bindings]]
 doc = "docs/vault/Home.md"
-target = "src/ui/builder.ts"
-sig = "fef0b629649d334c"
+target = "src/ui/advice.ts#moveHintFor"
+sig = "949f2162f6818415"
 
 [[bindings]]
 doc = "docs/vault/Home.md"
-target = "src/ui/shell.css"
-sig = "61ab15f3184ad775"
+target = "src/ui/aim-transform.ts#worldToClientPx"
+sig = "35eb1ca38538ce9d"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/ui/builder.ts#Builder"
+sig = "fc6fbeaaf87a455e"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/ui/builder.ts#SetGuard"
+sig = "fa1c46c814007aa9"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
+target = "src/ui/builder.ts#solidWord"
+sig = "80674cb2cb68768b"
 
 [[bindings]]
 doc = "docs/vault/Home.md"
@@ -367,63 +977,58 @@ sig = "8cce90d8ad95a55e"
 
 [[bindings]]
 doc = "docs/vault/Home.md"
+target = "src/world/levels/kitchen01.level.ts#KITCHEN_GAP"
+sig = "895f43722f7d48b4"
+
+[[bindings]]
+doc = "docs/vault/Home.md"
 target = "src/world/setPlacement.ts"
 sig = "1e9d20acc5da789a"
 
 [[bindings]]
 doc = "docs/vault/Home.md"
-target = "tests/e2e/filmstrip.spec.ts"
-sig = "5636ae9f5e71b390"
-
-[[bindings]]
-doc = "docs/vault/Home.md"
-target = "tests/e2e/playtest-y-clickdiff.spec.ts"
-sig = "d46c82ea92f7d9d6"
-
-[[bindings]]
-doc = "docs/vault/Home.md"
-target = "tests/e2e/program-voice.spec.ts"
-sig = "3c758e170fdc8d94"
-
-[[bindings]]
-doc = "docs/vault/Home.md"
-target = "tests/e2e/sound.spec.ts"
-sig = "9de5f0b210893f11"
-
-[[bindings]]
-doc = "docs/vault/Home.md"
-target = "tests/e2e/stage5-ready.spec.ts"
-sig = "83df9f2b46efb33d"
-
-[[bindings]]
-doc = "docs/vault/Home.md"
-target = "tests/unit/result.test.ts"
-sig = "58f5fe859fa18a99"
-
-[[bindings]]
-doc = "docs/vault/Home.md"
-target = "tools/hash-atlas.mjs"
-sig = "cb2c0c4b196ce59d"
-
-[[bindings]]
-doc = "docs/vault/Home.md"
-target = "tools/histogram.mjs"
-sig = "cb7dd5d5414784c4"
-
-[[bindings]]
-doc = "docs/vault/Home.md"
-target = "tools/pullback-verify.mjs"
-sig = "c9620f0f55fda987"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/boot.ts#ALT_LINES"
+sig = "e766989b21e57234"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
-target = "src/camera/build-camera.ts"
-sig = "97bc8bf7f213f2b6"
+target = "src/camera/build-camera.ts#BuildCamera"
+sig = "ad94d2f0b8e21d12"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/build-camera.ts#CANVAS_DRAG_PX"
+sig = "ef191a1b89e54422"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/build-camera.ts#DeathHoldOptions"
+sig = "719ab0beaf9398eb"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/build-camera.ts#RECENTER_MS"
+sig = "39017cde53e04c4e"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/build-camera.ts#attachBuildView"
+sig = "b694b4f29bac7f58"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/build-camera.ts#frameDeathHold"
+sig = "f1ba421d84a1ffd9"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/framing.ts#frameCamera"
+sig = "6b9ec63f90e9db3d"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
@@ -432,8 +1037,68 @@ sig = "6795087b6b40c960"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
-target = "src/camera/run-camera.ts"
-sig = "0718c259edd5c8f4"
+target = "src/camera/house-camera.ts#HOME_HAZE"
+sig = "9021931362a40c58"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/house-camera.ts#HouseCamera"
+sig = "02c70d40aabb8fa1"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/house-camera.ts#beatPullPose"
+sig = "943766bdab0e3b63"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/house-camera.ts#eyeClear"
+sig = "fdac3310d337d41b"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/house-camera.ts#homePose"
+sig = "e226b91c094aca9a"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/house-camera.ts#houseRunPlan"
+sig = "234c9d018ea8249d"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/house-camera.ts#houseRunPose"
+sig = "75cd4e2e31e0ab1b"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/house-camera.ts#menuPose"
+sig = "08b62014645be0fc"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/run-camera.ts#RUN_CAMERA"
+sig = "6b515602dd18b8c5"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/run-camera.ts#RunCamera"
+sig = "b799ab4bdb3dc9c2"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/run-camera.ts#RunCameraOptions"
+sig = "325a10e4b62753b3"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/run-camera.ts#RunCameraSolid"
+sig = "bf0a85898c55dfee"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/camera/run-camera.ts#RunCameraSource"
+sig = "6989733f4d036b99"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
@@ -442,8 +1107,43 @@ sig = "23d6349a19a9619e"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
-target = "src/pages/farewell.ts"
-sig = "158b37f69e015184"
+target = "src/feel/kittrack.ts#KitRig"
+sig = "067cbac0e6068542"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/feel/kittrack.ts#finishCapture"
+sig = "9798ea6824a6ecf2"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/pages/farewell.ts#CRANE_DWELL"
+sig = "a7eae349cc02fb56"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/pages/farewell.ts#CRANE_HAZE"
+sig = "f9596c9c16da647b"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/pages/farewell.ts#CRANE_MOVE"
+sig = "72c9f02798f3f6da"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/pages/farewell.ts#CRANE_STEP"
+sig = "aed3f072b5078a0c"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/pages/farewell.ts#cranePose"
+sig = "d374e73dbd0c0cce"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/pages/farewell.ts#farewellPlan"
+sig = "c583f0b8c2ebb137"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
@@ -457,8 +1157,48 @@ sig = "057fe1e7cdcc19ed"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
-target = "src/replay/cinematic.ts"
-sig = "7bb6815e1252b824"
+target = "src/pages/mount.ts#setCameraSolids"
+sig = "1b44fe43a51d952a"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/pages/mount.ts#setPlacementGuard"
+sig = "ce074416d839bfbc"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/physics/sim.ts#FIXED_DT"
+sig = "8bc635fd9bfdc37b"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/replay/cinematic.ts#REPLAY_FOV"
+sig = "70d597cdfac913a3"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/replay/cinematic.ts#stepAndRecord"
+sig = "595e83cb8db4b6d7"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/sets/index.ts#SetInstance"
+sig = "3fb56028fdd355c7"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/sound/voices.ts#snap"
+sig = "8debba48d184fa10"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/track/cross-section.ts#RAIL_WHEEL_HEIGHT"
+sig = "820acf67199163b8"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/track/snap.ts#fitSocket"
+sig = "15e649778decc54e"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
@@ -467,73 +1207,38 @@ sig = "94a2ee27e5931879"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
+target = "src/track/spline.ts#TrackSpline"
+sig = "13dae0cf60813d81"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
+target = "src/ui/builder.ts#Builder"
+sig = "fc6fbeaaf87a455e"
+
+[[bindings]]
+doc = "docs/vault/Modules/camera.md"
 target = "src/ui/motion.ts"
 sig = "e9d8f319019cbe3a"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
-target = "tests/e2e/a11y-touch.spec.ts"
-sig = "229f69d886fdc4b6"
+target = "src/world/house-frame.ts#roomGraph"
+sig = "95913f4e53d1f71c"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
-target = "tests/e2e/build-view.spec.ts"
-sig = "89483735cca2eb87"
+target = "src/world/levels/kitchen02.level.ts#kitchen02ArcBuild"
+sig = "22a212b274836e49"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
-target = "tests/e2e/camera-torture.spec.ts"
-sig = "51a7558d3b260ed0"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Modules/camera.md"
-target = "tests/e2e/filmstrip.spec.ts"
-sig = "5636ae9f5e71b390"
-
-[[bindings]]
-doc = "docs/vault/Modules/camera.md"
-target = "tests/e2e/loop.spec.ts"
-sig = "d4c50c7057aafa6c"
-
-[[bindings]]
-doc = "docs/vault/Modules/camera.md"
-target = "tests/e2e/playtest-tu.spec.ts"
-sig = "f2bf545d550efbb9"
-
-[[bindings]]
-doc = "docs/vault/Modules/camera.md"
-target = "tests/e2e/playtest-y-clickdiff.spec.ts"
-sig = "d46c82ea92f7d9d6"
-
-[[bindings]]
-doc = "docs/vault/Modules/camera.md"
-target = "tests/e2e/share-replay.spec.ts"
-sig = "93ef9b1b637505d3"
-
-[[bindings]]
-doc = "docs/vault/Modules/camera.md"
-target = "tests/unit/build-camera.test.ts"
-sig = "20b9d095e17ced76"
-
-[[bindings]]
-doc = "docs/vault/Modules/camera.md"
-target = "tests/unit/camera.test.ts"
-sig = "d187458fb9268c73"
-
-[[bindings]]
-doc = "docs/vault/Modules/camera.md"
-target = "tests/unit/cinematic.test.ts"
-sig = "9c9c7f1b81ffd43c"
-
-[[bindings]]
-doc = "docs/vault/Modules/camera.md"
-target = "tests/unit/farewell.test.ts"
-sig = "17ab5e19a4c746d3"
-
-[[bindings]]
-doc = "docs/vault/Modules/camera.md"
-target = "tests/unit/house.test.ts"
-sig = "461f942fafce1355"
+target = "src/world/world.ts#buildTrackMeshes"
+sig = "1f2eac3b3596fa4c"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
@@ -542,8 +1247,58 @@ sig = "f82276202a825f48"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
+target = "src/dev/cameras.ts#CanonicalShot"
+sig = "0884ecc658bb29cd"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/cameras.ts#RENDER_DPR"
+sig = "2c8e5aaee8b1252c"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/cameras.ts#RENDER_HEIGHT"
+sig = "f4c9aae700d3dd39"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/cameras.ts#RENDER_WIDTH"
+sig = "084c4f84cf6e35d9"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/cameras.ts#SET_SHOTS"
+sig = "ddb5930f25cc57f3"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/cameras.ts#SHOTS"
+sig = "d7965543141421e9"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/cameras.ts#canonicalCamera"
+sig = "7703eb50bae88ccd"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/cameras.ts#setCameras"
+sig = "86f1c3ceb44aa39e"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/cameras.ts#setShotList"
+sig = "08c665e1ffcbd1ca"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
 target = "src/dev/harness.ts"
 sig = "cbba3e39288b4433"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/harness.ts#FIXED_TIME"
+sig = "b4c8d9a3910f1958"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
@@ -552,8 +1307,28 @@ sig = "eb7edff0fcbccfaa"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
+target = "src/dev/post-params.ts#isPostQuality"
+sig = "3f8f9b93ec682eae"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/post-params.ts#parseFocusParam"
+sig = "3ef43784e65cdfe4"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
 target = "src/dev/registry.ts"
 sig = "08ebfda14427ef24"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/registry.ts#SceneEntry"
+sig = "8ba2418b703605d8"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/registry.ts#registerScene"
+sig = "c94968e405cd7878"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
@@ -577,6 +1352,16 @@ sig = "973c5109fd37e3d2"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
+target = "src/dev/scenes/garden.ts#FillBag"
+sig = "6f329c04f682cbc8"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/scenes/garden.ts#VariantSpec"
+sig = "a950400db585d599"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
 target = "src/dev/scenes/kitchen-a.ts"
 sig = "b3ffed4b20b94135"
 
@@ -592,6 +1377,11 @@ sig = "6076250d77860d77"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
+target = "src/dev/scenes/kitchen-c.ts#floor"
+sig = "449c869a6c920997"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
 target = "src/dev/scenes/kitchen-set.ts"
 sig = "7481e0597920c61a"
 
@@ -599,6 +1389,11 @@ sig = "7481e0597920c61a"
 doc = "docs/vault/Modules/dev.md"
 target = "src/dev/scenes/material-ramp.ts"
 sig = "0b8956e4fdc50db2"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/dev/scenes/material-ramp.ts#RAMP_VARIANTS"
+sig = "ef037eee71a11a5f"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
@@ -627,33 +1422,83 @@ sig = "10c2228c13c0edbb"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
+target = "src/render/car-rig.ts#createCarRig"
+sig = "1fdf5d4519cbbe9a"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
 target = "src/render/post/index.ts"
 sig = "6a3d57438cbc86cd"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
-target = "tests/e2e/bloom-flare.spec.ts"
-sig = "127008f7d6c9ecd1"
+target = "src/render/post/index.ts#PostStack"
+sig = "5ab1707ecf10ba91"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
-target = "tests/e2e/harness.spec.ts"
-sig = "5bb422cad39806e7"
+target = "src/replay/cinematic.ts#TapeRecorder"
+sig = "270ed65e84341b7e"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
-target = "tests/e2e/post-dispose.spec.ts"
-sig = "b478d0af092de344"
+target = "src/sets/bathroom/index.ts"
+sig = "42c2cc2e7dae4e41"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
-target = "tests/unit/render-post.test.ts"
-sig = "dbcc35ac0bef1fe8"
+target = "src/sets/bathroom/index.ts#buildBathroomSet"
+sig = "6f183893cd2022b7"
 
 [[bindings]]
 doc = "docs/vault/Modules/dev.md"
-target = "tools/render.mjs"
-sig = "5455fbef64c07ef3"
+target = "src/sets/bedroom/index.ts"
+sig = "f619bf84287798df"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/sets/bedroom/index.ts#buildBedroomSet"
+sig = "c7770baf41ec48ff"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/sets/kitchen/index.ts"
+sig = "8d54044f7dd6bb29"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/sets/kitchen/index.ts#buildKitchenSet"
+sig = "d7bf3af788000e90"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/track/build.ts#chain"
+sig = "835d9172f79d528f"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/track/snap.ts#fitSocket"
+sig = "15e649778decc54e"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/track/spline.ts#TrackSpline"
+sig = "13dae0cf60813d81"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/world/setPlacement.ts#placeSet"
+sig = "2141c24a36f2cabb"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
+
+[[bindings]]
+doc = "docs/vault/Modules/dev.md"
+target = "src/world/world.ts#buildTrackMeshes"
+sig = "1f2eac3b3596fa4c"
 
 [[bindings]]
 doc = "docs/vault/Modules/hazards.md"
@@ -682,13 +1527,48 @@ sig = "be1d9f07e84f7b87"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/camera/house-camera.ts"
+sig = "6795087b6b40c960"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
-target = "src/camera/house-camera.ts"
-sig = "6795087b6b40c960"
+target = "src/camera/house-camera.ts#HOME_HAZE"
+sig = "9021931362a40c58"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/camera/house-camera.ts#HouseCamera"
+sig = "02c70d40aabb8fa1"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/camera/house-camera.ts#beatPullPose"
+sig = "943766bdab0e3b63"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/camera/house-camera.ts#eyeClear"
+sig = "fdac3310d337d41b"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/camera/house-camera.ts#homePose"
+sig = "e226b91c094aca9a"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/camera/house-camera.ts#menuPose"
+sig = "08b62014645be0fc"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/ghost.ts#GhostState"
+sig = "d076eb6b3e208496"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/ghost.ts#parGhostRule"
+sig = "18fb0f63bed7255c"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
@@ -697,8 +1577,83 @@ sig = "314961a8c4ab0518"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
-target = "src/pages/house.ts"
-sig = "cb18de194e6a5213"
+target = "src/pages/house-sets.ts#dollhouseCut"
+sig = "f6124c802864f488"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house-sets.ts#doorframe"
+sig = "f39db8026bd134e9"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house-sets.ts#mountHouseSets"
+sig = "1a0773d0fe111703"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house-sets.ts#setHouseFace"
+sig = "d92eeee5cbec4935"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house-sets.ts#surfaceHouseTable"
+sig = "be0ba2d95f3ba734"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#HOUSE_BEAT"
+sig = "d821f7dc4c88e043"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#HOUSE_BEAT_LEVEL"
+sig = "6ee4f275ac2a57e5"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#HouseState"
+sig = "8ed16cf7e06236a5"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#ROOM_IDS"
+sig = "69f81cc9abea00fb"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#ROOM_LABEL"
+sig = "15539e534cd3f383"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#bootHouse"
+sig = "cb09239b2dbf045d"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#houseBestLine"
+sig = "ddcf1eedd37d090f"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#houseResultLine"
+sig = "3210a7905f6a2c9b"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#houseStatusLine"
+sig = "5216ab40b8681f88"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#windowAriaName"
+sig = "5310130a6fa0a609"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/house.ts#windowSillLine"
+sig = "efe861d3733b1b3f"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
@@ -707,8 +1662,68 @@ sig = "d89cb6a7f2d511ce"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
+target = "src/pages/intro.ts#markPremiereSeen"
+sig = "d1d28192a7595e28"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/mount.ts#buildGameSet"
+sig = "4aef583219b09cd6"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/pages/mount.ts#setCameraSolids"
+sig = "1b44fe43a51d952a"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/render/car-rig.ts#createCarRig"
+sig = "1fdf5d4519cbbe9a"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/render/lighting.ts#createLightingRig"
+sig = "a04f665948fc719b"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/render/tokens.ts#SET_TOKENS"
+sig = "5507dcc5934cdd04"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/render/tokens.ts#SetTokens"
+sig = "2112bffde43a769b"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
 target = "src/save/records.ts"
 sig = "b75f970975c8f7d1"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/save/records.ts#readHouseBest"
+sig = "5333a41a09739c6e"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/save/records.ts#recordHouseRun"
+sig = "0776716884e36113"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/save/save.ts#SaveSettings"
+sig = "93ca9933e6e9e268"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/share/card.ts#ShareCardState"
+sig = "4936e8ae33c5d370"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/share/chain.ts#rememberLink"
+sig = "9ef5718cc536ade0"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
@@ -717,8 +1732,58 @@ sig = "f733f01f728d12e3"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
+target = "src/sound/mount.ts#mountSound"
+sig = "8fb8918c245d95db"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/sound/sound.ts#SoundEngine"
+sig = "fb9a447049618018"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/sound/sound.ts#upAxisYOfQuat"
+sig = "3c2a85143657d7b4"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/sound/voices.ts#launch"
+sig = "0e29cf20e125ad74"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/sound/voices.ts#startRoomBed"
+sig = "7be9480f6c5ed62b"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/track/build.ts#Build"
+sig = "7d8b455a122d4117"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
 target = "src/ui/home-door.ts"
 sig = "c149ff9022ddbab4"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/ui/home-door.ts#mountHomeDoor"
+sig = "c17938b28eaef1a9"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/ui/levelselect.ts#createLinesTab"
+sig = "3c5cecdc216cbfd4"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/campaign.ts#CAMPAIGN"
+sig = "7c60753dd7c2d996"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/campaign.ts#CAMPAIGN_LADDER"
+sig = "7142c1df76dc4502"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
@@ -727,8 +1792,63 @@ sig = "f064125448010ad5"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
+target = "src/world/house-frame.ts#DESCENT_ORDER"
+sig = "5c39e30169ad63cf"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/house-frame.ts#Deck"
+sig = "9db42b3b87d37b47"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/house-frame.ts#Parcel"
+sig = "2e96f5722c045f85"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/house-frame.ts#approveParcels"
+sig = "6bc162fa4168fcbc"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/house-frame.ts#deckAlts"
+sig = "a7716341b168cbba"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/house-frame.ts#houseLayout"
+sig = "892508941e16d7f0"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/house-frame.ts#roomGraph"
+sig = "95913f4e53d1f71c"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/level.ts#Level"
+sig = "a0f3d9be4e6b61bb"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
 target = "src/world/levels/house.level.ts"
 sig = "127dc91b5220cb8c"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/levels/house.level.ts#HOUSE"
+sig = "875026f10daabab2"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/levels/house.level.ts#HOUSE_ID"
+sig = "61da0bc30102bd1d"
+
+[[bindings]]
+doc = "docs/vault/Modules/house.md"
+target = "src/world/levels/house.level.ts#HouseLevel"
+sig = "7461785a03a0d3de"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
@@ -737,33 +1857,78 @@ sig = "b5ce4907f6a9074e"
 
 [[bindings]]
 doc = "docs/vault/Modules/house.md"
-target = "tests/e2e/a11y.spec.ts"
-sig = "14377d995654d9c0"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
-doc = "docs/vault/Modules/house.md"
-target = "tests/e2e/downhill.spec.ts"
-sig = "8b11955644244c9e"
+doc = "docs/vault/Modules/juice.md"
+target = "src/juice/juice.ts"
+sig = "bed52996239942a5"
 
 [[bindings]]
-doc = "docs/vault/Modules/house.md"
-target = "tests/e2e/front-door.spec.ts"
-sig = "1f46b0d52e9d53b3"
+doc = "docs/vault/Modules/juice.md"
+target = "src/juice/juice.ts#JUICE"
+sig = "c4b37353451619aa"
 
 [[bindings]]
-doc = "docs/vault/Modules/house.md"
-target = "tests/e2e/goto.ts"
-sig = "cb1fd2703c276779"
+doc = "docs/vault/Modules/juice.md"
+target = "src/juice/juice.ts#JuiceEvent"
+sig = "27b09c8225d07fe0"
 
 [[bindings]]
-doc = "docs/vault/Modules/house.md"
-target = "tests/e2e/sound.spec.ts"
-sig = "9de5f0b210893f11"
+doc = "docs/vault/Modules/juice.md"
+target = "src/juice/juice.ts#JuiceFeed"
+sig = "8fe92d29ea529cc8"
 
 [[bindings]]
-doc = "docs/vault/Modules/house.md"
-target = "tests/unit/house-levels.test.ts"
-sig = "5eb6323f3932e6d7"
+doc = "docs/vault/Modules/juice.md"
+target = "src/juice/layer.ts"
+sig = "86753621e0cfc51b"
+
+[[bindings]]
+doc = "docs/vault/Modules/juice.md"
+target = "src/juice/layer.ts#JuiceLayerOptions"
+sig = "1731a91445aae2d1"
+
+[[bindings]]
+doc = "docs/vault/Modules/juice.md"
+target = "src/juice/layer.ts#createJuiceLayer"
+sig = "d182d87384e03217"
+
+[[bindings]]
+doc = "docs/vault/Modules/juice.md"
+target = "src/juice/layer.ts#zoneAt"
+sig = "42b1c135d82584d1"
+
+[[bindings]]
+doc = "docs/vault/Modules/juice.md"
+target = "src/physics/sim.ts#toWorldImpulse"
+sig = "c2d936454e839160"
+
+[[bindings]]
+doc = "docs/vault/Modules/juice.md"
+target = "src/sound/voices.ts#chime"
+sig = "fbf749fc34beb79a"
+
+[[bindings]]
+doc = "docs/vault/Modules/juice.md"
+target = "src/ui/motion.ts"
+sig = "e9d8f319019cbe3a"
+
+[[bindings]]
+doc = "docs/vault/Modules/juice.md"
+target = "src/ui/motion.ts#reducedMotionActive"
+sig = "5c5a5b79c329bb3f"
+
+[[bindings]]
+doc = "docs/vault/Modules/juice.md"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
+
+[[bindings]]
+doc = "docs/vault/Modules/juice.md"
+target = "src/world/world.ts#WorldState"
+sig = "35da89352531a642"
 
 [[bindings]]
 doc = "docs/vault/Modules/physics.md"
@@ -772,8 +1937,78 @@ sig = "cbba72af04a17c24"
 
 [[bindings]]
 doc = "docs/vault/Modules/physics.md"
-target = "src/physics/car.ts"
-sig = "371ef988b99714db"
+target = "src/feel/run.ts#loopTry"
+sig = "8c7ed2827126236a"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/feel/run.ts#rampRollRun"
+sig = "e3836877b776b05d"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#ATTACH_LOCAL"
+sig = "26e1c188175dbe77"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#CAR"
+sig = "23e5d5eca13c1422"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#GripField"
+sig = "adc44745148da670"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#WORK"
+sig = "0e0fad72d19c10f4"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#WheelSupport"
+sig = "3aa6e6aa47f3ee31"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#__ABLATE"
+sig = "ccf029f5637878f9"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#addWork"
+sig = "3da4197fc82de87a"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#applyRollingResistance"
+sig = "b59c33fa00d832f7"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#carSpeed"
+sig = "19ae97c87b590026"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#pointDke"
+sig = "6cf7c63e6503ccc0"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#spawnCar"
+sig = "5552aac99ce4b450"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#supportStep"
+sig = "eb8e21616ca092d1"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/car.ts#torqueDke"
+sig = "c541bcb478ab02a7"
 
 [[bindings]]
 doc = "docs/vault/Modules/physics.md"
@@ -782,23 +2017,33 @@ sig = "09c7f3eef715d605"
 
 [[bindings]]
 doc = "docs/vault/Modules/physics.md"
-target = "tests/unit/ablation.test.ts"
-sig = "0606c89252f3a2d3"
+target = "src/physics/sim.ts#HASH_INTERVAL"
+sig = "5caf44df7f56503f"
 
 [[bindings]]
 doc = "docs/vault/Modules/physics.md"
-target = "tests/unit/world.test.ts"
-sig = "9599dbdb90965a2b"
+target = "src/physics/sim.ts#addStaticBoxes"
+sig = "0ac04c470051f66b"
 
 [[bindings]]
 doc = "docs/vault/Modules/physics.md"
-target = "tools/feel.mjs"
-sig = "4c45526e4182ba0a"
+target = "src/physics/sim.ts#createWorld"
+sig = "47e4492b2bd76215"
 
 [[bindings]]
-doc = "docs/vault/Modules/render.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+doc = "docs/vault/Modules/physics.md"
+target = "src/physics/sim.ts#toWorldSpeed"
+sig = "4d5e819c4e4aab09"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/track/pieces.ts#ImpulseBody"
+sig = "397925dc1ae57a3b"
+
+[[bindings]]
+doc = "docs/vault/Modules/physics.md"
+target = "src/world/world.ts#STALL_SPEED"
+sig = "14cefaf196b44fa1"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
@@ -827,8 +2072,18 @@ sig = "6076250d77860d77"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
+target = "src/dev/scenes/kitchen-c.ts#floor"
+sig = "449c869a6c920997"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
 target = "src/dev/scenes/material-ramp.ts"
 sig = "0b8956e4fdc50db2"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/pages/ghostLinks.ts#LinkRaceContext"
+sig = "f31c262db153a96c"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
@@ -837,8 +2092,13 @@ sig = "314961a8c4ab0518"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
-target = "src/pages/share.ts"
-sig = "601501f2ac74d46d"
+target = "src/pages/house-sets.ts#surfaceHouseTable"
+sig = "be0ba2d95f3ba734"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/physics/sim.ts#SIM_SCALE"
+sig = "78eb2f89e854ebf5"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
@@ -847,8 +2107,38 @@ sig = "10c2228c13c0edbb"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
+target = "src/render/car-rig.ts#CAR_GROUND_LIFT"
+sig = "88842cb55eb02e9e"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/car-rig.ts#CAR_SPIN_DAMP"
+sig = "09e04924a1bba403"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/car-rig.ts#CAR_WHEEL_RADIUS"
+sig = "88d4fc5d852ce512"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/car-rig.ts#CarRig"
+sig = "8f97cf05a45dcbfa"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/car-rig.ts#createCarRig"
+sig = "1fdf5d4519cbbe9a"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
 target = "src/render/film.ts"
 sig = "2eb775c4288f5c26"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/film.ts#stainDecal"
+sig = "6d0b2d57fbef7308"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
@@ -857,8 +2147,48 @@ sig = "0e4e78212a50e506"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
+target = "src/render/geometry.ts#bowlForm"
+sig = "e77e352492c140c8"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/geometry.ts#toyBlock"
+sig = "0a5af6b34323b2d2"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/geometry.ts#trackChannel"
+sig = "4e82cf1f892fdc0f"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
 target = "src/render/lighting.ts"
 sig = "492743f87f45cb80"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/lighting.ts#LightingRig"
+sig = "0a72f7d4cdc3966c"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/lighting.ts#LightingRigOptions"
+sig = "7bb605b06ea23f45"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/lighting.ts#applyKeyLight"
+sig = "fde1297516974e31"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/lighting.ts#createLightingRig"
+sig = "a04f665948fc719b"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/lighting.ts#fillFromRig"
+sig = "cb8fb3094ba941b0"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
@@ -867,8 +2197,153 @@ sig = "608391146d0569b3"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
+target = "src/render/materials.ts#ceramic"
+sig = "2f12ff8a092e2683"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/materials.ts#ceramicSaturationLift"
+sig = "cf3241a89cb9afd5"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/materials.ts#dieCastPaint"
+sig = "2bf9354c0a3c9080"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/materials.ts#fabric"
+sig = "5f5e9eaf5a8543c2"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/materials.ts#glass"
+sig = "a13658c6880481ac"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/materials.ts#liquid"
+sig = "d060697d0764707d"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/materials.ts#paintedWood"
+sig = "869789d00dc9e741"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/materials.ts#trackPlastic"
+sig = "818881248b000f90"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/bloom.ts"
+sig = "926a545fd3a260dc"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/bloom.ts#BLOOM_SIZE_GATE_TAXELS"
+sig = "f38b8612ad5383fc"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/bloom.ts#BLOOM_SOFT_CEILING"
+sig = "24d96f81d1d0c9da"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/bloom.ts#SoftBloomPass"
+sig = "2bae2dcfffd36c36"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/grade.ts"
+sig = "7239f5ba0419f1de"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/grade.ts#gradeFromTokens"
+sig = "3a76b21bcb75d357"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/index.ts#PostStackOptions"
+sig = "7e6192f70b61dcff"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/index.ts#applyQuality"
+sig = "982a010ba7f88c10"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/index.ts#buildPostStages"
+sig = "9800730251add9c4"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/index.ts#createPlayPostStack"
+sig = "374de6a4df5e720a"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/index.ts#createPostStack"
+sig = "3a6f5f1cf43c1fc0"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/tilt-shift.ts"
+sig = "babcb85b05acebae"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/tilt-shift.ts#TiltShiftPass"
+sig = "41134b0fd551e3b8"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/post/tilt-shift.ts#tiltShiftParams"
+sig = "3178771abba67a1e"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
 target = "src/render/tokens.ts"
 sig = "0abdb9a10e2cf1ec"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/tokens.ts#CONTACT_LIGHTNESS_FLOOR"
+sig = "30802eab62bfe510"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/tokens.ts#GLOBAL_TOKENS"
+sig = "3144f8f880475842"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/tokens.ts#GlobalTokens"
+sig = "4e919bcb96f792e2"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/tokens.ts#SET_TOKENS"
+sig = "5507dcc5934cdd04"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/tokens.ts#SetTokens"
+sig = "2112bffde43a769b"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/tokens.ts#clampLightness"
+sig = "fd524dc0d9ba740f"
+
+[[bindings]]
+doc = "docs/vault/Modules/render.md"
+target = "src/render/tokens.ts#cssVars"
+sig = "ff7ba1e9d269dceb"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
@@ -877,48 +2352,38 @@ sig = "db6bc0ac181bbbe0"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
-target = "tests/e2e/bloom-flare.spec.ts"
-sig = "127008f7d6c9ecd1"
+target = "src/render/toon-material.ts#ToonMaterial"
+sig = "55abd4482cf19ba0"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
-target = "tests/e2e/post-dispose.spec.ts"
-sig = "b478d0af092de344"
+target = "src/render/toon-material.ts#ToonMaterialParams"
+sig = "67056a54b6285f85"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
-target = "tests/unit/render-materials.test.ts"
-sig = "7b31151e38510ae3"
+target = "src/render/toon-material.ts#ToonRamp"
+sig = "eb5508fd1b42fdaa"
 
 [[bindings]]
 doc = "docs/vault/Modules/render.md"
-target = "tests/unit/render-post.test.ts"
-sig = "dbcc35ac0bef1fe8"
-
-[[bindings]]
-doc = "docs/vault/Modules/render.md"
-target = "tests/unit/tokens.test.ts"
-sig = "0f065f90d47289b6"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
-target = "docs/vault/Reference/hash-atlas.json"
-sig = "8103abcc04701236"
+target = "src/camera/run-camera.ts#RunCamera"
+sig = "b799ab4bdb3dc9c2"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
-target = "scripts/probe-ghost-flip.mjs"
-sig = "637433c5f0504d86"
+target = "src/dev/scenes/bedroom.ts#finish"
+sig = "692fc2fbf955c2c7"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
-target = "scripts/probe-piece-order.mjs"
-sig = "38ba83af4eebb5bf"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/dev/scenes/kitchen-c.ts#floor"
+sig = "449c869a6c920997"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
@@ -927,13 +2392,103 @@ sig = "4729a6ad2b71b866"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
-target = "src/pages/share.ts"
-sig = "601501f2ac74d46d"
+target = "src/pages/ghost.ts#GhostMode"
+sig = "19aa95a9ec2f1540"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
-target = "src/replay/cinematic.ts"
-sig = "7bb6815e1252b824"
+target = "src/pages/ghost.ts#GhostRace"
+sig = "170d0efe2cb89aa0"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/pages/ghost.ts#cachedGhostTrace"
+sig = "ecae8300307ada60"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/pages/ghost.ts#deriveGhostTrace"
+sig = "b9d41519d8531b5d"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/pages/share.ts#startReplayPlayer"
+sig = "08687c5f0be944c0"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/physics/sim.ts#FIXED_DT"
+sig = "8bc635fd9bfdc37b"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/physics/sim.ts#HASH_INTERVAL"
+sig = "5caf44df7f56503f"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/physics/sim.ts#hashBodies"
+sig = "fe6121ef6de2f6cc"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/render/car-rig.ts#createCarRig"
+sig = "1fdf5d4519cbbe9a"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#REPLAY_BLEND"
+sig = "e8a563920c1f6161"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#REPLAY_FINISH_LEAD"
+sig = "b63dabf8bd5ec02a"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#REPLAY_TAIL"
+sig = "723e8a7877a26bf3"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#ReplayDirector"
+sig = "94533d455f38c7a6"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#RunTrace"
+sig = "2b7603f630afe42c"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#STATUS_LABEL"
+sig = "86e96e8eae0654a4"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#TapeRecorder"
+sig = "270ed65e84341b7e"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#cupView"
+sig = "55b6a4c325d17bc1"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#deriveEvents"
+sig = "f1c04ddbcaf2e2ed"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#planShots"
+sig = "437ea139659592b4"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/cinematic.ts#stepAndRecord"
+sig = "595e83cb8db4b6d7"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
@@ -942,8 +2497,48 @@ sig = "6485563f5203b12f"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
-target = "src/share/card.ts"
-sig = "e5ff9f48c99e7ce4"
+target = "src/replay/replay.ts#TraceSample"
+sig = "21c7e58e1ff4a16f"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/replay/replay.ts#replayRun"
+sig = "e99531fcd9de806e"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/share/card.ts#ShareCardState"
+sig = "4936e8ae33c5d370"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/share/share.ts#parseShareUrl"
+sig = "2dccd9bac9dd2a77"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/sound/voices.ts#launch"
+sig = "0e29cf20e125ad74"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/track/build.ts#fixtureQuota"
+sig = "65b88d101870f80d"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/track/build.ts#reify"
+sig = "ccfe589a4eac8ee2"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/track/build.ts#serialize"
+sig = "8310ce0fea32ea54"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/track/snap.ts#canonicalBuild"
+sig = "038bc98f489e1102"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
@@ -952,88 +2547,33 @@ sig = "cec34f4bfcbe5ea5"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
+target = "src/ui/advice.ts#playerPieceCount"
+sig = "9660ae4aede3f6a5"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
+target = "src/world/levels/feeltrack.level.ts#getLevel"
+sig = "e8680b13d49c09ae"
+
+[[bindings]]
+doc = "docs/vault/Modules/replay.md"
 target = "src/world/pars.json"
 sig = "b5ce4907f6a9074e"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
-target = "tests/e2e/determinism.spec.ts"
-sig = "a9ef19f44fc7b9f8"
+target = "src/world/stars.ts#ParsEntry"
+sig = "5071e97e7dc3cff0"
 
 [[bindings]]
 doc = "docs/vault/Modules/replay.md"
-target = "tests/e2e/ghost-purity.spec.ts"
-sig = "5380ab46aebc4875"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/e2e/ghosts.spec.ts"
-sig = "9bba870284864c86"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/e2e/replay-red.spec.ts"
-sig = "07fe61ba016b343d"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/e2e/replay.spec.ts"
-sig = "3d3537c9c8b3f35a"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/e2e/share-replay.spec.ts"
-sig = "93ef9b1b637505d3"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/e2e/stage5-bb-feel.spec.ts"
-sig = "a9aff0cd8b8519be"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/e2e/stage5-ready.spec.ts"
-sig = "46a3e4eca61f0a28"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/unit/chain.test.ts"
-sig = "5d041314a5ab7538"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/unit/cinematic.test.ts"
-sig = "9c9c7f1b81ffd43c"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/unit/ghost.test.ts"
-sig = "27a7413dd8be3e75"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/unit/replay.test.ts"
-sig = "c55f143b9eaa05bc"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tests/unit/share-v1.test.ts"
-sig = "a073aabab12a4fec"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tools/hash-atlas.mjs"
-sig = "cb2c0c4b196ce59d"
-
-[[bindings]]
-doc = "docs/vault/Modules/replay.md"
-target = "tools/replay-all.mjs"
-sig = "5032349490e77279"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/boot.ts#startBuildFor"
+sig = "3848c97ace230dab"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
@@ -1042,8 +2582,28 @@ sig = "4729a6ad2b71b866"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
+target = "src/pages/ghost.ts#ghostDefaultEnabled"
+sig = "535fd7da3abd1d7c"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
 target = "src/save/daily.ts"
 sig = "2ea9ef449cfe5edc"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/daily.ts#dailyChipLine"
+sig = "c66a912610deb42a"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/daily.ts#dailyLinkLine"
+sig = "1b752a179ce85806"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/daily.ts#dailySeed"
+sig = "34c10851033be151"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
@@ -1052,8 +2612,233 @@ sig = "b75f970975c8f7d1"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
-target = "src/save/save.ts"
-sig = "d5caa09b5262a959"
+target = "src/save/records.ts#NamedLine"
+sig = "b2fe6ea126a0e986"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/records.ts#PersonalRecords"
+sig = "044fc5de7249c11d"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/records.ts#RECORDS_HONESTY"
+sig = "94452f8c8f60e8dc"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/records.ts#accumulateBadges"
+sig = "c8b95c7038ae6bcf"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/records.ts#readHouseBest"
+sig = "5333a41a09739c6e"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/records.ts#readRecords"
+sig = "563e63ffe1a89cf2"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/records.ts#recordHouseRun"
+sig = "0776716884e36113"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/records.ts#recordNamedLine"
+sig = "28f8879b7875ee55"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#BuildAutosave"
+sig = "894039623ced18fd"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#CAS_ATTEMPTS"
+sig = "fb30202a60039189"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#CORRUPT_KEY_PREFIX"
+sig = "1aa7b088cd07f416"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#GhostSettings"
+sig = "c760bc4017098a61"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#MigrationOutcome"
+sig = "46b85f7d92eacdf2"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#QUARANTINE_CAP"
+sig = "84b490b1da2b8781"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#SAVE_KEY"
+sig = "46feef295b9a81b2"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#SAVE_VERSION"
+sig = "45539899aee48ee2"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#SaveData"
+sig = "53da6dce8b76bc92"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#SaveProgress"
+sig = "9e408ea8674e6e5d"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#SaveSettings"
+sig = "93ca9933e6e9e268"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#SoundSettings"
+sig = "9ffc511b321c15a4"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#StampedMaps"
+sig = "8ce35bca31bd2269"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#chooseStamped"
+sig = "1e3b30b66954223d"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#clearSave"
+sig = "c465ec729a974c86"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#coerceBuild"
+sig = "45b5ca352d90fb9f"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#createBuildAutosave"
+sig = "6c0ab085f1baf387"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#downloadSaveFile"
+sig = "a7b73a19000eea45"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#importSaveFile"
+sig = "f2919a7c64419cce"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#isSaveData"
+sig = "a69bde656450d3d2"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#listQuarantined"
+sig = "0eb6145830ca63bf"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#loadSave"
+sig = "81d17513a84c7e2a"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#memoryStorage"
+sig = "46f497bf6f43e97b"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#mergeEnvelope"
+sig = "29fd04533defc3dd"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#mergeEnvelopes"
+sig = "459d94a367df36d6"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#migrateBlob"
+sig = "c602de61caede58c"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#migrateDetailed"
+sig = "4caaad23acdc0f08"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#normalizeEnvelope"
+sig = "f0140e534e839879"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#noteSaveWrite"
+sig = "808d0ad039052754"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#quarantineRaw"
+sig = "c631887d37ca3447"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#recordStars"
+sig = "a80b0c7c9080d8b5"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#rememberBuild"
+sig = "1a56d263bf531041"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#replaceSave"
+sig = "c9ba05cc985bafa1"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#salvageBlob"
+sig = "62193d8299a8d602"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#saveFileJson"
+sig = "7dbacac1745bbba5"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#saveSave"
+sig = "0ae4bf04718b9614"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#savedBuild"
+sig = "2b2578c63d3b45eb"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/save/save.ts#writeJournals"
+sig = "a37dddb53da54f00"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
@@ -1062,8 +2847,18 @@ sig = "6214622006e38f48"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
-target = "src/sound/sound.ts"
-sig = "ba4b1f85d3546c31"
+target = "src/track/build.ts#Build"
+sig = "7d8b455a122d4117"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/track/build.ts#chain"
+sig = "835d9172f79d528f"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
+target = "src/track/build.ts#serialize"
+sig = "8310ce0fea32ea54"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
@@ -1077,68 +2872,23 @@ sig = "e1bff588771cda42"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
+target = "src/ui/settings.ts#SaveWindow"
+sig = "6a2bb7f1586e34b7"
+
+[[bindings]]
+doc = "docs/vault/Modules/save.md"
 target = "src/world/campaign.ts"
 sig = "8cce90d8ad95a55e"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
-target = "tests/e2e/cross-tab-save.spec.ts"
-sig = "8c930ef3d31a46f0"
+target = "src/world/campaign.ts#dailyBoardId"
+sig = "a507219064e99e7f"
 
 [[bindings]]
 doc = "docs/vault/Modules/save.md"
-target = "tests/e2e/playtest-tu.spec.ts"
-sig = "f2bf545d550efbb9"
-
-[[bindings]]
-doc = "docs/vault/Modules/save.md"
-target = "tests/e2e/save-quarantine.spec.ts"
-sig = "17684f9bc1d1a69e"
-
-[[bindings]]
-doc = "docs/vault/Modules/save.md"
-target = "tests/e2e/save-volume.spec.ts"
-sig = "033ba03754d1bc71"
-
-[[bindings]]
-doc = "docs/vault/Modules/save.md"
-target = "tests/unit/callouts.test.ts"
-sig = "12a2dc0e4e1c0edb"
-
-[[bindings]]
-doc = "docs/vault/Modules/save.md"
-target = "tests/unit/chain.test.ts"
-sig = "5d041314a5ab7538"
-
-[[bindings]]
-doc = "docs/vault/Modules/save.md"
-target = "tests/unit/house.test.ts"
-sig = "461f942fafce1355"
-
-[[bindings]]
-doc = "docs/vault/Modules/save.md"
-target = "tests/unit/save.test.ts"
-sig = "12818e6463688827"
-
-[[bindings]]
-doc = "docs/vault/Modules/save.md"
-target = "tests/unit/sound.test.ts"
-sig = "e03373c1ba8e4697"
-
-[[bindings]]
-doc = "docs/vault/Modules/save.md"
-target = "tests/unit/tally.test.ts"
-sig = "acb752424410203e"
-
-[[bindings]]
-doc = "docs/vault/Modules/sets-kitchen.md"
-target = "scripts/gen-pars.mjs"
-sig = "8ac21bf68e36431d"
-
-[[bindings]]
-doc = "docs/vault/Modules/sets-kitchen.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/world/campaign.ts#levelUnlock"
+sig = "4130c722bb025ecc"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets-kitchen.md"
@@ -1147,8 +2897,38 @@ sig = "7481e0597920c61a"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/dev/scenes/kitchen-set.ts#tokens"
+sig = "707bcaa6719a2741"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/render/film.ts#stainDecal"
+sig = "6d0b2d57fbef7308"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/render/lighting.ts#LightingRig"
+sig = "0a72f7d4cdc3966c"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/render/lighting.ts#applyKeyLight"
+sig = "fde1297516974e31"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/render/toon-material.ts#ToonMaterialParams"
+sig = "67056a54b6285f85"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
 target = "src/sets/index.ts"
 sig = "6a655ca6744e08bf"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/index.ts#SetInstanceHazard"
+sig = "a7a013261c1c506e"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets-kitchen.md"
@@ -1157,8 +2937,93 @@ sig = "ab279d61dd7ba620"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#BOWL"
+sig = "bc30e05614bba37f"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#BOWL_ARC"
+sig = "4028aa879838b0ca"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#BOWL_RIM_RADIUS"
+sig = "e906899b8fc94989"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#BOWL_SOCKET_FRAMES"
+sig = "7de9c1273a8561eb"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#COUNTER"
+sig = "ff7bff4314ad221c"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#HAZARDS"
+sig = "1e8e86d8abd15819"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#SET_SCALE"
+sig = "795fcdca73f0db28"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#STAGING"
+sig = "ad1da7f1ef1a33a1"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#TAP"
+sig = "cba308ac50cfd346"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#TILE_BOWL"
+sig = "dcb5c60c20bb90d2"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/data.ts#insideCounter"
+sig = "6c2639041a54ac45"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
 target = "src/sets/kitchen/index.ts"
 sig = "8d54044f7dd6bb29"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/index.ts#KitchenSet"
+sig = "1132b48881310b35"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sets/kitchen/index.ts#buildKitchenSet"
+sig = "d7bf3af788000e90"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/sound/bus.ts#Room"
+sig = "5eba017f0ff29639"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/world/levels/kitchen01.level.ts#KitchenLevel"
+sig = "9744cef00df5fc8e"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/world/levels/kitchen01.level.ts#WetPatch"
+sig = "d2b4098198700911"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/world/levels/kitchen03.level.ts#KITCHEN03_BOWL"
+sig = "8c9a8355912c38a4"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets-kitchen.md"
@@ -1172,23 +3037,33 @@ sig = "1e9d20acc5da789a"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets-kitchen.md"
-target = "tests/unit/kitchen-set.test.ts"
-sig = "419088dfb08c761f"
+target = "src/world/setPlacement.ts#gardenSetPlacement"
+sig = "e1be15001c851b20"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets-kitchen.md"
-target = "tests/unit/set-wiring.test.ts"
-sig = "1c20018312f789f9"
+target = "src/world/setPlacement.ts#kitchenSetPlacement"
+sig = "cd9e48e557baabcd"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets-kitchen.md"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "docs/explorations/bedroom/production-hero.png"
-sig = "30af55b32a0f0f22"
+target = "src/camera/run-camera.ts#RunCamera"
+sig = "b799ab4bdb3dc9c2"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/camera/run-camera.ts#RunCameraOptions"
+sig = "325a10e4b62753b3"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/dev/cameras.ts#SET_SHOTS"
+sig = "ddb5930f25cc57f3"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
@@ -1197,8 +3072,8 @@ sig = "b2c21595abbb2c44"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "src/dev/scenes/bathroom.ts"
-sig = "5347bb2fb13e8a43"
+target = "src/dev/scenes/bathroom.ts#VariantSpec"
+sig = "7028a0ca62376fdc"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
@@ -1207,8 +3082,13 @@ sig = "4d1f2cef3d55b0a4"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "src/dev/scenes/bedroom.ts"
-sig = "0a888ace48655987"
+target = "src/dev/scenes/bedroom.ts#shell"
+sig = "0a724857d7852115"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/dev/scenes/kitchen-c.ts#floor"
+sig = "449c869a6c920997"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
@@ -1217,13 +3097,93 @@ sig = "057fe1e7cdcc19ed"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
+target = "src/pages/mount.ts#buildGameSet"
+sig = "4aef583219b09cd6"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/pages/mount.ts#collectSetBoxes"
+sig = "99896092c3267f32"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/pages/mount.ts#setPlacementGuard"
+sig = "ce074416d839bfbc"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/render/lighting.ts#createLightingRig"
+sig = "a04f665948fc719b"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/render/lighting.ts#fillFromRig"
+sig = "cb8fb3094ba941b0"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/render/tokens.ts#SET_TOKENS"
+sig = "5507dcc5934cdd04"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
 target = "src/render/toon-material.ts"
 sig = "db6bc0ac181bbbe0"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
+target = "src/render/toon-material.ts#ToonMaterialParams"
+sig = "67056a54b6285f85"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
 target = "src/sets/bathroom/data.ts"
 sig = "bfd26cd5fd6a2a77"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bathroom/data.ts#BATHROOM_TOKENS"
+sig = "40130d472aa576a7"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bathroom/data.ts#DRAIN"
+sig = "6d3176da4019a280"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bathroom/data.ts#SOAPDISH"
+sig = "9656a1d93243fd4c"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bathroom/data.ts#SOCKETS"
+sig = "c9b73524fe9ba917"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bathroom/data.ts#SURFACES"
+sig = "7dd386f436364e8a"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bathroom/data.ts#TILES"
+sig = "917feafdcded3975"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bathroom/data.ts#TOOTHBRUSH"
+sig = "0e731f8a867ee9e6"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bathroom/data.ts#TOWELS"
+sig = "d670174016df9b90"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bathroom/data.ts#TUB"
+sig = "6a69b3b1c8406b3a"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
@@ -1237,8 +3197,68 @@ sig = "7dddd37e7adaea37"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/data.ts#BED"
+sig = "3438e79ea511c08b"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/data.ts#BOOK_PYRAMID"
+sig = "5c407b1cb1250086"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/data.ts#CABLE"
+sig = "be1167e02bfea717"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/data.ts#CARD_GAP"
+sig = "063daae3acd48e83"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/data.ts#DESK"
+sig = "c647e75e1971a73d"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/data.ts#DRAWER_SOCKET_FRAMES"
+sig = "60bcae2f0ac1b746"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/data.ts#DRESSER"
+sig = "abba079584fa608a"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/data.ts#HOMEWORK"
+sig = "a845a7e7338ad5db"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/data.ts#LAMP"
+sig = "9d154956e067b093"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/data.ts#SEAMS"
+sig = "8970b6a039945741"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
 target = "src/sets/bedroom/index.ts"
 sig = "f619bf84287798df"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/bedroom/index.ts#buildBedroomSet"
+sig = "c7770baf41ec48ff"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/garage/data.ts#GARAGE_TOKENS"
+sig = "da94da211fd03983"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
@@ -1247,8 +3267,8 @@ sig = "85fea3da970c0e69"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "src/sets/garden/index.ts"
-sig = "07a6e76f2ec04399"
+target = "src/sets/garden/data.ts#STONE_FILL_SCALE"
+sig = "8e34af8d51a9d83d"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
@@ -1257,18 +3277,58 @@ sig = "6a655ca6744e08bf"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
+target = "src/sets/index.ts#PORCH_SET"
+sig = "9521c54112b11e4a"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/index.ts#SETS"
+sig = "3d42fe380af83b00"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/index.ts#SetInstance"
+sig = "3fb56028fdd355c7"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/index.ts#SetRegistration"
+sig = "7c3ab746a4f377ca"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/kitchen/index.ts#KitchenSet"
+sig = "1132b48881310b35"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
 target = "src/sets/porch/data.ts"
 sig = "c6f64cb86daf87db"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "src/sets/porch/index.ts"
-sig = "d80fcdaccddc7908"
+target = "src/sets/porch/data.ts#PORCH_SOCKET_FRAMES"
+sig = "8314f36723cc1e52"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "src/ui/builder.ts"
-sig = "fef0b629649d334c"
+target = "src/sets/porch/data.ts#SHADOW_TINT_SKY_LIFT"
+sig = "c8b36eda039b5545"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sets/porch/index.ts#porchFillFromRig"
+sig = "7eb5e8ed89068f8d"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/sound/bus.ts#Room"
+sig = "5eba017f0ff29639"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
+target = "src/ui/builder.ts#solidWord"
+sig = "80674cb2cb68768b"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
@@ -1277,43 +3337,48 @@ sig = "dd4082020e29d4bb"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
+target = "src/ui/callouts.ts#PROP_CALLOUTS"
+sig = "3ed10ed0ae833472"
+
+[[bindings]]
+doc = "docs/vault/Modules/sets.md"
 target = "src/world/setPlacement.ts"
 sig = "1e9d20acc5da789a"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "tests/e2e/bedroom-set.spec.ts"
-sig = "7a9b8333cdfac9b3"
+target = "src/world/setPlacement.ts#GARDEN_AXIS_OFFSET"
+sig = "cfd16de68c359be7"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "tests/e2e/porch-set.spec.ts"
-sig = "2b24068cdedb9162"
+target = "src/world/setPlacement.ts#PORCH_AXIS_OFFSET"
+sig = "da56f39ce2d0fcf3"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "tests/unit/bathroom-levels.test.ts"
-sig = "fb8de097120a8c96"
+target = "src/world/setPlacement.ts#bathroomSetPlacement"
+sig = "028e4082fb6265c9"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "tests/unit/porch-levels.test.ts"
-sig = "05ccd6489c396eaa"
+target = "src/world/setPlacement.ts#bedroomSetPlacement"
+sig = "6099440270990bdb"
 
 [[bindings]]
 doc = "docs/vault/Modules/sets.md"
-target = "tests/unit/set-wiring.test.ts"
-sig = "1c20018312f789f9"
+target = "src/world/setPlacement.ts#gardenSetPlacement"
+sig = "e1be15001c851b20"
 
 [[bindings]]
-doc = "docs/vault/Modules/share.md"
-target = "scripts/gen-pars.mjs"
-sig = "8ac21bf68e36431d"
+doc = "docs/vault/Modules/sets.md"
+target = "src/world/setPlacement.ts#kitchenSetPlacement"
+sig = "cd9e48e557baabcd"
 
 [[bindings]]
-doc = "docs/vault/Modules/share.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+doc = "docs/vault/Modules/sets.md"
+target = "src/world/setPlacement.ts#porchSetPlacement"
+sig = "0732235f4946c296"
 
 [[bindings]]
 doc = "docs/vault/Modules/share.md"
@@ -1322,13 +3387,13 @@ sig = "f82276202a825f48"
 
 [[bindings]]
 doc = "docs/vault/Modules/share.md"
-target = "src/pages/house.ts"
-sig = "cb18de194e6a5213"
+target = "src/pages/ghostLinks.ts#LinkRace"
+sig = "c70b0d431e5c4469"
 
 [[bindings]]
 doc = "docs/vault/Modules/share.md"
-target = "src/pages/share.ts"
-sig = "601501f2ac74d46d"
+target = "src/save/records.ts#PersonalRecords"
+sig = "044fc5de7249c11d"
 
 [[bindings]]
 doc = "docs/vault/Modules/share.md"
@@ -1337,8 +3402,63 @@ sig = "fa92dc753cd3495a"
 
 [[bindings]]
 doc = "docs/vault/Modules/share.md"
+target = "src/share/card.ts#ShareCardState"
+sig = "4936e8ae33c5d370"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/card.ts#cardCaption"
+sig = "fea041650402ec4b"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/card.ts#downloadBlob"
+sig = "b4aed451bb69aa0e"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/card.ts#generateShareCard"
+sig = "760038ada214e93d"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/card.ts#heroCameraFor"
+sig = "f1fa340a0aaf2aa3"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
 target = "src/share/chain.ts"
 sig = "6214622006e38f48"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/chain.ts#CHAIN_CAP"
+sig = "c702560645794a1d"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/chain.ts#beatLineage"
+sig = "eda8d9decc5c38cb"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/chain.ts#chainLinkPayload"
+sig = "3bb47f75f0ae8692"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/chain.ts#chainRankLine"
+sig = "bcc20279d107d430"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/chain.ts#cupGoalFromBuild"
+sig = "37cd854c34d32a24"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/chain.ts#rememberLink"
+sig = "9ef5718cc536ade0"
 
 [[bindings]]
 doc = "docs/vault/Modules/share.md"
@@ -1347,48 +3467,88 @@ sig = "4abd0065309ac032"
 
 [[bindings]]
 doc = "docs/vault/Modules/share.md"
-target = "tests/e2e/chain.spec.ts"
-sig = "b4bb683eedf7ebcf"
+target = "src/share/share.ts#ShareCodec"
+sig = "e0127b1546edd17c"
 
 [[bindings]]
 doc = "docs/vault/Modules/share.md"
-target = "tests/e2e/lineage.spec.ts"
-sig = "cb4f8033ba3bbd3a"
+target = "src/share/share.ts#SharePayload"
+sig = "c65f01fe56164ab8"
 
 [[bindings]]
 doc = "docs/vault/Modules/share.md"
-target = "tests/e2e/replay.spec.ts"
-sig = "3d3537c9c8b3f35a"
+target = "src/share/share.ts#decodeShareUrl"
+sig = "d3a1c1cf17bc6af9"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/share.ts#encodeShareUrl"
+sig = "db23b40c2816b3d4"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/share.ts#extractShareRef"
+sig = "ab8bcc415967cdb1"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/share.ts#fromShareJson"
+sig = "14425075da2d6369"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/share.ts#parOfRun"
+sig = "cdb22c6ecc2678fd"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/share.ts#parseShareUrl"
+sig = "2dccd9bac9dd2a77"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/share.ts#platformCodec"
+sig = "70e4446cd7e8cfb5"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/share/share.ts#shareJson"
+sig = "93009fea63053e3b"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/track/build.ts#deserialize"
+sig = "983e0ec1e8aec3bc"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/track/build.ts#serialize"
+sig = "8310ce0fea32ea54"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/world/levels/feeltrack.level.ts#getLevel"
+sig = "e8680b13d49c09ae"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/world/stars.ts#starGlyphs"
+sig = "29cb2f468cbcf249"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
+
+[[bindings]]
+doc = "docs/vault/Modules/share.md"
+target = "src/world/world.ts#buildTrackMeshes"
+sig = "1f2eac3b3596fa4c"
 
 [[bindings]]
 doc = "docs/vault/Modules/share.md"
 target = "tests/fixtures/share-v1.json"
 sig = "1f56fb7aecc5ae37"
-
-[[bindings]]
-doc = "docs/vault/Modules/share.md"
-target = "tests/unit/card.test.ts"
-sig = "bd62c7fc1dbe05dd"
-
-[[bindings]]
-doc = "docs/vault/Modules/share.md"
-target = "tests/unit/chain.test.ts"
-sig = "5d041314a5ab7538"
-
-[[bindings]]
-doc = "docs/vault/Modules/share.md"
-target = "tests/unit/share-v1.test.ts"
-sig = "a073aabab12a4fec"
-
-[[bindings]]
-doc = "docs/vault/Modules/share.md"
-target = "tests/unit/share.test.ts"
-sig = "4027748e1e9f62a9"
-
-[[bindings]]
-doc = "docs/vault/Modules/share.md"
-target = "tools/hash-atlas.mjs"
-sig = "cb2c0c4b196ce59d"
 
 [[bindings]]
 doc = "docs/vault/Modules/sound.md"
@@ -1437,13 +3597,73 @@ sig = "fc98edbbe806f84d"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "scripts/gen-pars.mjs"
-sig = "8ac21bf68e36431d"
+target = "src/boot.ts#ALT_LINES"
+sig = "e766989b21e57234"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/boot.ts#LADDER"
+sig = "a91a48e3dab8983b"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/boot.ts#bootGame"
+sig = "cb12a6a91d8ca463"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/boot.ts#dailyAddress"
+sig = "9627ec745118f094"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/boot.ts#initialBuild"
+sig = "f21b6296cc2e784f"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/boot.ts#nextLevelId"
+sig = "c66d8401469070d4"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/boot.ts#resolveLevel"
+sig = "89a8686e05a1365e"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/boot.ts#startBuildFor"
+sig = "3848c97ace230dab"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/boot.ts#startPage"
+sig = "4ff275f3be5dc278"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/boot.ts#trayParityBuild"
+sig = "ff81a93b2dcf0503"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/camera/build-camera.ts#frameDeathHold"
+sig = "f1ba421d84a1ffd9"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/camera/framing.ts#runStatusLine"
+sig = "1599e1bc9d8e3e37"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/camera/house-camera.ts#beatPullPose"
+sig = "943766bdab0e3b63"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/camera/run-camera.ts#RunCamera"
+sig = "b799ab4bdb3dc9c2"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
@@ -1452,13 +3672,33 @@ sig = "cbba3e39288b4433"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
+target = "src/feel/kittrack.ts#KitRig"
+sig = "067cbac0e6068542"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/feel/kittrack.ts#finishCapture"
+sig = "9798ea6824a6ecf2"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/juice/juice.ts#JuiceFeed"
+sig = "8fe92d29ea529cc8"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
 target = "src/main.ts"
 sig = "a38e01706f33daf6"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "src/pages/farewell.ts"
-sig = "158b37f69e015184"
+target = "src/pages/farewell.ts#cranePose"
+sig = "d374e73dbd0c0cce"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/pages/farewell.ts#farewellPlan"
+sig = "c583f0b8c2ebb137"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
@@ -1467,8 +3707,53 @@ sig = "4729a6ad2b71b866"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
+target = "src/pages/ghost.ts#GhostRace"
+sig = "170d0efe2cb89aa0"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/pages/ghost.ts#cachedGhostTrace"
+sig = "ecae8300307ada60"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/pages/ghost.ts#parGhostEarned"
+sig = "feddfbcfad1d9493"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/pages/ghost.ts#parGhostRule"
+sig = "18fb0f63bed7255c"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/pages/ghost.ts#parGhostSurface"
+sig = "6a47a2b0ae3f8580"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/pages/house.ts#HOUSE_BEAT_LEVEL"
+sig = "6ee4f275ac2a57e5"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
 target = "src/pages/intro.ts"
 sig = "d89cb6a7f2d511ce"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/pages/mount.ts#collectSetBoxes"
+sig = "99896092c3267f32"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/pages/mount.ts#setPlacementGuard"
+sig = "ce074416d839bfbc"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/pages/runEnd.ts#RunEnd"
+sig = "b7cd2afa99018c6e"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
@@ -1477,13 +3762,28 @@ sig = "86ad7571be6c9101"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "src/pages/share.ts"
-sig = "601501f2ac74d46d"
+target = "src/pages/select.ts#bootLevelSelect"
+sig = "2eca2eca1f064854"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "src/replay/cinematic.ts"
-sig = "7bb6815e1252b824"
+target = "src/render/post/bloom.ts#SoftBloomPass"
+sig = "2bae2dcfffd36c36"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/render/post/index.ts#createPlayPostStack"
+sig = "374de6a4df5e720a"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/replay/cinematic.ts#TapeRecorder"
+sig = "270ed65e84341b7e"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/replay/replay.ts#replayRun"
+sig = "e99531fcd9de806e"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
@@ -1492,8 +3792,68 @@ sig = "2ea9ef449cfe5edc"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
+target = "src/save/daily.ts#dailySeed"
+sig = "34c10851033be151"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/save/save.ts#createBuildAutosave"
+sig = "6c0ab085f1baf387"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/save/save.ts#recordStars"
+sig = "a80b0c7c9080d8b5"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/save/save.ts#rememberBuild"
+sig = "1a56d263bf531041"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/save/save.ts#savedBuild"
+sig = "2b2578c63d3b45eb"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/sets/bathroom/data.ts#TILES"
+sig = "917feafdcded3975"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/sets/bathroom/index.ts"
+sig = "42c2cc2e7dae4e41"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/sets/bedroom/index.ts"
+sig = "f619bf84287798df"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
 target = "src/sets/index.ts"
 sig = "6a655ca6744e08bf"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/sets/index.ts#SetInstance"
+sig = "3fb56028fdd355c7"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/sets/index.ts#SetRegistration"
+sig = "7c3ab746a4f377ca"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/sets/kitchen/index.ts"
+sig = "8d54044f7dd6bb29"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/sets/kitchen/index.ts#buildKitchenSet"
+sig = "d7bf3af788000e90"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
@@ -1502,8 +3862,43 @@ sig = "fa92dc753cd3495a"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
+target = "src/share/share.ts#encodeShareUrl"
+sig = "db23b40c2816b3d4"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
 target = "src/ui/advice.ts"
 sig = "cec34f4bfcbe5ea5"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/advice.ts#goalNounFor"
+sig = "cc3e4fce9850ad17"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/advice.ts#levelTrayParams"
+sig = "4add44fe3d7cb959"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/advice.ts#placedWhereFor"
+sig = "cc22f625ad17c1a4"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/advice.ts#playerPieceCount"
+sig = "9660ae4aede3f6a5"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/builder.ts#Builder"
+sig = "fc6fbeaaf87a455e"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/builder.ts#BuilderOptions"
+sig = "946c0ea892157040"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
@@ -1512,8 +3907,28 @@ sig = "dd4082020e29d4bb"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
+target = "src/ui/callouts.ts#firstSetAppearance"
+sig = "0ee22679143344fb"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/callouts.ts#firstSight"
+sig = "9370c8966fc916fa"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
 target = "src/ui/errors.ts"
 sig = "08a476fc4a349428"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/errors.ts#boundaryStopped"
+sig = "5dd06480a7236eb4"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/errors.ts#installErrorBoundary"
+sig = "8b39ed29d8b57cd0"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
@@ -1522,13 +3937,43 @@ sig = "3c5a96399a09b23c"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
+target = "src/ui/help.ts#createHelpDrawer"
+sig = "746efe015ce6e929"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/help.ts#frameCamera"
+sig = "f427c68642337b65"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
 target = "src/ui/levelselect.ts"
 sig = "5978237f128276a1"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "src/ui/result.ts"
-sig = "cd7b8d2f177f37a7"
+target = "src/ui/levelselect.ts#createLevelSelect"
+sig = "1fd882aa580b2196"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/result.ts#ResultPanel"
+sig = "082dd881f9f47bff"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/result.ts#createResultPanel"
+sig = "c34e0c8940d8435d"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/result.ts#createRunRecorder"
+sig = "6515e22d3631988a"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/ui/result.ts#resultModel"
+sig = "c1f95aa8a16500b2"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
@@ -1542,88 +3987,78 @@ sig = "8cce90d8ad95a55e"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
+target = "src/world/campaign.ts#dailyBoardId"
+sig = "a507219064e99e7f"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/world/campaign.ts#levelUnlock"
+sig = "4130c722bb025ecc"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/world/levels/feeltrack.level.ts#FEELTRACK"
+sig = "a12120933c72298c"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/world/levels/feeltrack.level.ts#getLevel"
+sig = "e8680b13d49c09ae"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
+target = "src/world/levels/kitchen02.level.ts#kitchen02ArcBuild"
+sig = "22a212b274836e49"
+
+[[bindings]]
+doc = "docs/vault/Modules/src.md"
 target = "src/world/pars.json"
 sig = "b5ce4907f6a9074e"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "src/world/setPlacement.ts"
-sig = "2292c87818bc3c75"
+target = "src/world/setPlacement.ts#PORCH_ROWS"
+sig = "b5ad2d2969fa4c1b"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/builder.spec.ts"
-sig = "bce1a05de2d8cb2c"
+target = "src/world/setPlacement.ts#STANDARD"
+sig = "f4ade495d589c8d9"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/campaign.spec.ts"
-sig = "ec632ace702f8f1d"
+target = "src/world/setPlacement.ts#kitchenSetPlacement"
+sig = "cd9e48e557baabcd"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/error-boundary.spec.ts"
-sig = "18307e4ee9098b5e"
+target = "src/world/stars.ts#ParsEntry"
+sig = "5071e97e7dc3cff0"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/goto.ts"
-sig = "cb1fd2703c276779"
+target = "src/world/stars.ts#parFor"
+sig = "d1e947a94beffa78"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/intro.spec.ts"
-sig = "8caa431bba7e22cd"
+target = "src/world/stars.ts#starsFor"
+sig = "1cde1fe3754ae9a3"
 
 [[bindings]]
 doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/loop.spec.ts"
-sig = "d4c50c7057aafa6c"
-
-[[bindings]]
-doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/playtest-rs.spec.ts"
-sig = "b71c68df5d5db463"
-
-[[bindings]]
-doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/playtest-tu.spec.ts"
-sig = "f2bf545d550efbb9"
-
-[[bindings]]
-doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/result.spec.ts"
-sig = "4e829f527d320010"
-
-[[bindings]]
-doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/shell-truth.spec.ts"
-sig = "86430a422610f461"
-
-[[bindings]]
-doc = "docs/vault/Modules/src.md"
-target = "tests/e2e/smoke.spec.ts"
-sig = "20e80db307cc71e3"
-
-[[bindings]]
-doc = "docs/vault/Modules/src.md"
-target = "tests/unit/boot.test.ts"
-sig = "cbe55f8def42a8c2"
-
-[[bindings]]
-doc = "docs/vault/Modules/src.md"
-target = "tests/unit/camera.test.ts"
-sig = "d187458fb9268c73"
-
-[[bindings]]
-doc = "docs/vault/Modules/src.md"
-target = "tests/unit/kitchen-levels.test.ts"
-sig = "9c6d05daff1e0345"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/camera/run-camera.ts#RunCamera"
+sig = "b799ab4bdb3dc9c2"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/dev/scenes/kitchen-c.ts#floor"
+sig = "449c869a6c920997"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
@@ -1637,8 +4072,43 @@ sig = "86753621e0cfc51b"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
+target = "src/pages/ghost.ts#GhostMode"
+sig = "19aa95a9ec2f1540"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/pages/ghost.ts#cachedGhostTrace"
+sig = "ecae8300307ada60"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/pages/ghostLinks.ts#LinkRace"
+sig = "c70b0d431e5c4469"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
 target = "src/physics/sim.ts"
 sig = "09c7f3eef715d605"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/physics/sim.ts#FIXED_DT"
+sig = "8bc635fd9bfdc37b"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/replay/cinematic.ts#ReplayDirector"
+sig = "94533d455f38c7a6"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/replay/cinematic.ts#RunTrace"
+sig = "2b7603f630afe42c"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/replay/cinematic.ts#TapeRecorder"
+sig = "270ed65e84341b7e"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
@@ -1647,13 +4117,88 @@ sig = "6485563f5203b12f"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
+target = "src/replay/replay.ts#TraceSample"
+sig = "21c7e58e1ff4a16f"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/replay/replay.ts#replayRun"
+sig = "e99531fcd9de806e"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/daily.ts#dailyChipLine"
+sig = "c66a912610deb42a"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
 target = "src/save/records.ts"
 sig = "b75f970975c8f7d1"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
-target = "src/save/save.ts"
-sig = "d5caa09b5262a959"
+target = "src/save/records.ts#NamedLine"
+sig = "b2fe6ea126a0e986"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/records.ts#PersonalRecords"
+sig = "044fc5de7249c11d"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/records.ts#RECORDS_HONESTY"
+sig = "94452f8c8f60e8dc"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/records.ts#accumulateBadges"
+sig = "c8b95c7038ae6bcf"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/records.ts#lineAnchorKey"
+sig = "81521e05fa3de312"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/records.ts#readNamedLine"
+sig = "2d9540429a6ef6d2"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/records.ts#readRecords"
+sig = "563e63ffe1a89cf2"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/records.ts#recordNamedLine"
+sig = "28f8879b7875ee55"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/save.ts#SAVE_VERSION"
+sig = "45539899aee48ee2"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/save.ts#SaveData"
+sig = "53da6dce8b76bc92"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/save.ts#SaveSettings"
+sig = "93ca9933e6e9e268"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/save.ts#StampedMaps"
+sig = "8ce35bca31bd2269"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/save/save.ts#normalizeEnvelope"
+sig = "f0140e534e839879"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
@@ -1662,8 +4207,78 @@ sig = "6214622006e38f48"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
+target = "src/share/chain.ts#chainRankLine"
+sig = "bcc20279d107d430"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
 target = "src/tally/detectors.ts"
 sig = "abf3235a5422c51a"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#AIR_MIN_S"
+sig = "bbc6c58da4f25eec"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#BADGE_CAP_PER_RUN"
+sig = "6e29635c1c6f3564"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#CATCH_MIN_AIR_S"
+sig = "6ce3732ccff5b0d0"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#FALL_MIN_DROP_M"
+sig = "c26da74659d37f54"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#FALL_MIN_S"
+sig = "ba67cb82788cf868"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#RUNOUT_MIN_M"
+sig = "13e3c7ffd50e2e7c"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#RoomRect"
+sig = "0d1fc2ea58290bd8"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#SPEND_MIN_GAIN_MPS"
+sig = "e2f4619e3de0f712"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#TallyOptions"
+sig = "910a7d5bcc0348b7"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#TallySample"
+sig = "8731fe61cbaabb05"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#roomAt"
+sig = "3fc0bfc96245fdd8"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#tallyCounts"
+sig = "dc22bfc76a761dc7"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
+target = "src/tally/detectors.ts#tallyFromTrace"
+sig = "ebe5af57dcdc6723"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
@@ -1672,43 +4287,48 @@ sig = "ab46b4b0788b568c"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
+target = "src/tally/tape.ts#TallyTape"
+sig = "c1857389f390ae0d"
+
+[[bindings]]
+doc = "docs/vault/Modules/tally.md"
 target = "src/track/build.ts"
 sig = "b1c0158be9e7b094"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
-target = "src/ui/result.ts"
-sig = "cd7b8d2f177f37a7"
+target = "src/track/build.ts#chain"
+sig = "835d9172f79d528f"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
-target = "tests/e2e/tally.spec.ts"
-sig = "8140a0b060fd81aa"
+target = "src/track/build.ts#fixtureQuota"
+sig = "65b88d101870f80d"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
-target = "tests/unit/tally.test.ts"
-sig = "acb752424410203e"
+target = "src/track/build.ts#serialize"
+sig = "8310ce0fea32ea54"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
-target = "tools/spike-freehouse.mjs"
-sig = "ff51252b8588fba3"
+target = "src/ui/levelselect.ts#createLinesTab"
+sig = "3c5cecdc216cbfd4"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
-target = "tools/tally-fixtures.ts"
-sig = "70f55b9bf9197892"
+target = "src/ui/result.ts#JUMP_MIN_TAKEOFF_VY"
+sig = "73e328534895fcc6"
 
 [[bindings]]
 doc = "docs/vault/Modules/tally.md"
-target = "tools/tally-sweep.mjs"
-sig = "f32bf0920290a276"
+target = "src/ui/result.ts#tallyLines"
+sig = "7c578856c1aa7c38"
 
 [[bindings]]
-doc = "docs/vault/Modules/track.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+doc = "docs/vault/Modules/tally.md"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
@@ -1722,8 +4342,63 @@ sig = "23d6349a19a9619e"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
+target = "src/physics/sim.ts#SIM_SCALE"
+sig = "78eb2f89e854ebf5"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
 target = "src/track/build.ts"
 sig = "b1c0158be9e7b094"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/build.ts#Build"
+sig = "7d8b455a122d4117"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/build.ts#PlacedPiece"
+sig = "aee9e31291de2556"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/build.ts#chain"
+sig = "835d9172f79d528f"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/build.ts#deserialize"
+sig = "983e0ec1e8aec3bc"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/build.ts#fixtureQuota"
+sig = "65b88d101870f80d"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/build.ts#goalExitJoinIndex"
+sig = "c2fe36af9b4ff4a1"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/build.ts#pullbackTargetIndex"
+sig = "cfd6f132b46df21c"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/build.ts#reify"
+sig = "ccfe589a4eac8ee2"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/build.ts#rigFingerprint"
+sig = "139790be107bbe73"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/build.ts#serialize"
+sig = "8310ce0fea32ea54"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
@@ -1732,8 +4407,58 @@ sig = "8f79e5fc5faffae7"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
+target = "src/track/cross-section.ts#DECK_HALF_WIDTH"
+sig = "ac2e11b42029d531"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/cross-section.ts#DECK_THICKNESS"
+sig = "df9893794c5ad586"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/cross-section.ts#RAIL_HEIGHT"
+sig = "6d5c7d9bbf5bfdb8"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/cross-section.ts#RAIL_LIP_REACH"
+sig = "0eab4bb4edd9fd6b"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/cross-section.ts#RAIL_LIP_THICKNESS"
+sig = "8e537f5fc5657ff1"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/cross-section.ts#TRACK_HALF_WIDTH"
+sig = "ec3018a9c055df52"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/cross-section.ts#U_CHANNEL"
+sig = "acff3fb718c219c8"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/cross-section.ts#sectionRings"
+sig = "4fef44ab992ff40d"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
 target = "src/track/material.ts"
 sig = "b10082b8262b15be"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/material.ts#FIXTURE_SIGNAL"
+sig = "0979bc247eecd6a6"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/material.ts#TRACK_FRICTION"
+sig = "275658cfb516b2d8"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
@@ -1742,8 +4467,133 @@ sig = "f95f15e27e3ebc58"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#DEFAULTS"
+sig = "1763dac676849426"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#PIECES"
+sig = "d0c171e31124b2ad"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#PIECE_KINDS"
+sig = "3a18d9f5190d91ec"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#PIECE_LABELS"
+sig = "03e56d67209fe081"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#PieceDef"
+sig = "fe4ff2350bf4a8ff"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#PieceParams"
+sig = "b65a687cadb8891a"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#applyImpulse"
+sig = "b2d6803806238292"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#captureVolume"
+sig = "73d508a407321f5e"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#defaultParams"
+sig = "7a3ff883a88c0566"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#empty"
+sig = "abf0fb28d22dafd7"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#loopGeometry"
+sig = "08cce5d597a17be8"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#pieceGeometries"
+sig = "8215f016b2d7e7a1"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#pieceLabel"
+sig = "926f9fd25fe004ca"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#pieceSegments"
+sig = "911e3d7266561574"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#pieceSpline"
+sig = "052295b92078d0dc"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#pitchArc"
+sig = "52053b377301a493"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#resolveParams"
+sig = "35c4efc64a5633ed"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#straight"
+sig = "38eff82002b0dd3d"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/pieces.ts#yawArc"
+sig = "444ba1799f020914"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
 target = "src/track/snap.ts"
 sig = "92cf24ddcf9e37f8"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/snap.ts#SNAP_ANGLE_TOL"
+sig = "f131a3b78b787f78"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/snap.ts#SNAP_ROLL_TOL"
+sig = "88b5f36ee1e9abb4"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/snap.ts#SNAP_TRANSLATION_TOL"
+sig = "453c6b00ea38851a"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/snap.ts#canonicalBuild"
+sig = "038bc98f489e1102"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/snap.ts#fitSocket"
+sig = "15e649778decc54e"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/snap.ts#snapSocket"
+sig = "1b60220ca31853b3"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
@@ -1752,53 +4602,148 @@ sig = "e83f876461cb13e5"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
+target = "src/track/socket.ts#Socket"
+sig = "9ef599e37c36714c"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/socket.ts#rollAngle"
+sig = "0eff970ccc9a800c"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/socket.ts#socketAt"
+sig = "0f3d80778e903df0"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/socket.ts#socketGap"
+sig = "52300306868fec06"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/socket.ts#socketMatrix"
+sig = "26a88749cfcabefd"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/socket.ts#splineSockets"
+sig = "491eae7e8abad2e0"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/socket.ts#tangentAngle"
+sig = "7517d03f05a2fe5e"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/socket.ts#transformSocket"
+sig = "5d1f606fd3c620af"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
 target = "src/track/spline.ts"
 sig = "94a2ee27e5931879"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
-target = "src/world/world.ts"
-sig = "bc498e41825a7292"
+target = "src/track/spline.ts#RapierColliderFactory"
+sig = "785a9fafe323b186"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
-target = "tests/unit/track-rolling.test.ts"
-sig = "39bbfa56d8e2a4d0"
+target = "src/track/spline.ts#SegmentSpec"
+sig = "dc45b9eb30461495"
 
 [[bindings]]
 doc = "docs/vault/Modules/track.md"
-target = "tests/unit/track.test.ts"
-sig = "4e0fc998b5b96411"
+target = "src/track/spline.ts#TESSELLATION"
+sig = "845873f6fa7ff479"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/spline.ts#TrackFrame"
+sig = "239a0676b1cdd79d"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/track/spline.ts#TrackSpline"
+sig = "13dae0cf60813d81"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/ui/advice.ts#moveHintFor"
+sig = "949f2162f6818415"
+
+[[bindings]]
+doc = "docs/vault/Modules/track.md"
+target = "src/world/world.ts#buildTrackMeshes"
+sig = "1f2eac3b3596fa4c"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "scripts/a11y-contrast.mjs"
-sig = "34f51f12bc6f83bd"
+target = "src/boot.ts#bootGame"
+sig = "cb12a6a91d8ca463"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "scripts/k04-flatten-sweep.mjs"
-sig = "28d55d69395234bb"
+target = "src/boot.ts#dailyAddress"
+sig = "9627ec745118f094"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "scripts/probe-ghost-flip.mjs"
-sig = "637433c5f0504d86"
+target = "src/boot.ts#initialBuild"
+sig = "f21b6296cc2e784f"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "scripts/probe-piece-order.mjs"
-sig = "38ba83af4eebb5bf"
+target = "src/boot.ts#nextLevelId"
+sig = "c66d8401469070d4"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/boot.ts#resolveLevel"
+sig = "89a8686e05a1365e"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "src/camera/build-camera.ts"
-sig = "97bc8bf7f213f2b6"
+target = "src/boot.ts#startBuildFor"
+sig = "3848c97ace230dab"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/boot.ts#trayParityBuild"
+sig = "ff81a93b2dcf0503"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/camera/build-camera.ts#CANVAS_DRAG_PX"
+sig = "ef191a1b89e54422"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/camera/build-camera.ts#RECENTER_MS"
+sig = "39017cde53e04c4e"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/camera/build-camera.ts#attachBuildView"
+sig = "b694b4f29bac7f58"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/camera/framing.ts#runStatusLine"
+sig = "1599e1bc9d8e3e37"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/dev/scenes/kitchen-c.ts#floor"
+sig = "449c869a6c920997"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/juice/layer.ts#createJuiceLayer"
+sig = "d182d87384e03217"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
@@ -1807,8 +4752,73 @@ sig = "a38e01706f33daf6"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "src/pages/farewell.ts"
-sig = "158b37f69e015184"
+target = "src/pages/farewell.ts#CRANE_CLEAR"
+sig = "d293abb2670efee3"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#CRANE_HAZE"
+sig = "f9596c9c16da647b"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#CRANE_STEP"
+sig = "aed3f072b5078a0c"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#FAREWELL_KEY"
+sig = "5107715754b2d496"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#FarewellOptions"
+sig = "b869c1eb15874fb2"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#FarewellPlan"
+sig = "e6b326e17c7459f1"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#FarewellState"
+sig = "3970c0603e56b846"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#craneAtmosphere"
+sig = "6ee69aa3e7535071"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#craneInMove"
+sig = "85031938bd9564bf"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#cranePose"
+sig = "d374e73dbd0c0cce"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#farewellPlan"
+sig = "c583f0b8c2ebb137"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#farewellTally"
+sig = "ac38d564abc3e55e"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#farewellWanted"
+sig = "413d2b046fd71d57"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/farewell.ts#startFarewell"
+sig = "c94a23fb6f36dcca"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
@@ -1817,13 +4827,78 @@ sig = "4729a6ad2b71b866"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
+target = "src/pages/ghost.ts#GhostRace"
+sig = "170d0efe2cb89aa0"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/ghost.ts#GhostState"
+sig = "d076eb6b3e208496"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/ghost.ts#cachedGhostTrace"
+sig = "ecae8300307ada60"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/ghost.ts#deriveGhostTrace"
+sig = "b9d41519d8531b5d"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/ghost.ts#ghostDefaultEnabled"
+sig = "535fd7da3abd1d7c"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/ghost.ts#parGhostEarned"
+sig = "feddfbcfad1d9493"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/ghost.ts#parGhostRule"
+sig = "18fb0f63bed7255c"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/ghost.ts#parGhostSurface"
+sig = "6a47a2b0ae3f8580"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/ghostLinks.ts#LinkRace"
+sig = "c70b0d431e5c4469"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
 target = "src/pages/house-sets.ts"
 sig = "314961a8c4ab0518"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "src/pages/house.ts"
-sig = "cb18de194e6a5213"
+target = "src/pages/house-sets.ts#HouseSets"
+sig = "8ab5732c1e982f3c"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/house-sets.ts#doorframe"
+sig = "f39db8026bd134e9"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/house.ts#bootHouse"
+sig = "cb09239b2dbf045d"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/house.ts#windowAriaName"
+sig = "5310130a6fa0a609"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/house.ts#windowSillLine"
+sig = "efe861d3733b1b3f"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
@@ -1832,13 +4907,58 @@ sig = "d89cb6a7f2d511ce"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
+target = "src/pages/mount.ts#setCameraSolids"
+sig = "1b44fe43a51d952a"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/mount.ts#setPlacementGuard"
+sig = "ce074416d839bfbc"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/runEnd.ts#RunEnd"
+sig = "b7cd2afa99018c6e"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/pages/runEnd.ts#RunEndContext"
+sig = "40e0619a05922f9d"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
 target = "src/pages/select.ts"
 sig = "86ad7571be6c9101"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "src/pages/share.ts"
-sig = "601501f2ac74d46d"
+target = "src/pages/select.ts#bootLevelSelect"
+sig = "2eca2eca1f064854"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/render/tokens.ts#SetTokens"
+sig = "2112bffde43a769b"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/replay/cinematic.ts#TapeRecorder"
+sig = "270ed65e84341b7e"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/replay/replay.ts#replayRun"
+sig = "e99531fcd9de806e"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/daily.ts#dailyChipLine"
+sig = "c66a912610deb42a"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/daily.ts#dailySeed"
+sig = "34c10851033be151"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
@@ -1847,13 +4967,83 @@ sig = "b75f970975c8f7d1"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
+target = "src/save/records.ts#RECORDS_HONESTY"
+sig = "94452f8c8f60e8dc"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/records.ts#accumulateBadges"
+sig = "c8b95c7038ae6bcf"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#SaveData"
+sig = "53da6dce8b76bc92"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#SaveProgress"
+sig = "9e408ea8674e6e5d"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#SaveSettings"
+sig = "93ca9933e6e9e268"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#StampedMaps"
+sig = "8ce35bca31bd2269"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#downloadSaveFile"
+sig = "a7b73a19000eea45"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#importSaveFile"
+sig = "f2919a7c64419cce"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#listQuarantined"
+sig = "0eb6145830ca63bf"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#loadSave"
+sig = "81d17513a84c7e2a"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#recordStars"
+sig = "a80b0c7c9080d8b5"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#replaceSave"
+sig = "c9ba05cc985bafa1"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/save/save.ts#salvageBlob"
+sig = "62193d8299a8d602"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
 target = "src/sets/bathroom/index.ts"
 sig = "42c2cc2e7dae4e41"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "src/sets/garden/index.ts"
-sig = "07a6e76f2ec04399"
+target = "src/sets/index.ts"
+sig = "6a655ca6744e08bf"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/sets/index.ts#SetRegistration"
+sig = "7c3ab746a4f377ca"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
@@ -1862,8 +5052,133 @@ sig = "6214622006e38f48"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
+target = "src/share/chain.ts#chainRankLine"
+sig = "bcc20279d107d430"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/share/share.ts#encodeShareUrl"
+sig = "db23b40c2816b3d4"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/share/share.ts#parseShareUrl"
+sig = "2dccd9bac9dd2a77"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/sound/bus.ts#Room"
+sig = "5eba017f0ff29639"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/sound/sound.ts#SoundEngine"
+sig = "fb9a447049618018"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/sound/voices.ts#hazard"
+sig = "e35c3747e6bf2025"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/sound/voices.ts#launch"
+sig = "0e29cf20e125ad74"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/tally/detectors.ts#BADGE_WORDS"
+sig = "be144a65310c714b"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
 target = "src/track/build.ts"
 sig = "b1c0158be9e7b094"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/build.ts#Build"
+sig = "7d8b455a122d4117"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/build.ts#goalExitJoinIndex"
+sig = "c2fe36af9b4ff4a1"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/build.ts#pullbackTargetIndex"
+sig = "cfd6f132b46df21c"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/build.ts#reify"
+sig = "ccfe589a4eac8ee2"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/build.ts#rigFingerprint"
+sig = "139790be107bbe73"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/pieces.ts#PIECE_KINDS"
+sig = "3a18d9f5190d91ec"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/pieces.ts#PIECE_LABELS"
+sig = "03e56d67209fe081"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/pieces.ts#captureVolume"
+sig = "73d508a407321f5e"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/pieces.ts#pieceGeometries"
+sig = "8215f016b2d7e7a1"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/pieces.ts#pieceLabel"
+sig = "926f9fd25fe004ca"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/snap.ts#SNAP_ANGLE_TOL"
+sig = "f131a3b78b787f78"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/snap.ts#SNAP_TRANSLATION_TOL"
+sig = "453c6b00ea38851a"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/snap.ts#canonicalBuild"
+sig = "038bc98f489e1102"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/snap.ts#fitSocket"
+sig = "15e649778decc54e"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/snap.ts#snapSocket"
+sig = "1b60220ca31853b3"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/socket.ts#socketGap"
+sig = "52300306868fec06"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/track/socket.ts#tangentAngle"
+sig = "7517d03f05a2fe5e"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
@@ -1872,13 +5187,163 @@ sig = "cec34f4bfcbe5ea5"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
+target = "src/ui/advice.ts#actionableKindsFor"
+sig = "f576fa82f76fb430"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/advice.ts#flippedKindsFor"
+sig = "1a1ce66559f88b38"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/advice.ts#goalNounFor"
+sig = "cc3e4fce9850ad17"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/advice.ts#levelTrayParams"
+sig = "4add44fe3d7cb959"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/advice.ts#moveHintFor"
+sig = "949f2162f6818415"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/advice.ts#placedKindsFor"
+sig = "2ee1c03914d736a9"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/advice.ts#placedWhereFor"
+sig = "cc22f625ad17c1a4"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/advice.ts#playerPieceCount"
+sig = "9660ae4aede3f6a5"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/advice.ts#stockedKindsFor"
+sig = "358156edf4a040d9"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
 target = "src/ui/aim-transform.ts"
 sig = "85920b82ecda91cd"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "src/ui/builder.ts"
-sig = "fef0b629649d334c"
+target = "src/ui/aim-transform.ts#worldToClientPx"
+sig = "35eb1ca38538ce9d"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#AIM_TIE_PX"
+sig = "7629c1bd2bcb8674"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#AimHint"
+sig = "6dc90708071dbe03"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#Builder"
+sig = "fc6fbeaaf87a455e"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#BuilderElements"
+sig = "0b2dc6c5b7e52e5a"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#BuilderOptions"
+sig = "946c0ea892157040"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#FLIP_WHY"
+sig = "914e2e8cdcfde183"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#GHOST_LABEL"
+sig = "de002519255b1b5a"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#GhostState"
+sig = "f3d38447e4dc27b3"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#HOVER_PX"
+sig = "70bf4bab478eecf7"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#JOIN_TOL"
+sig = "fe17965c850e2065"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#REVERSING_WHY"
+sig = "d02a93df7440bc02"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#ROTATE_MS"
+sig = "a1bb75582b4babf3"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#Target"
+sig = "84e2788ca6f775b9"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#blockedRimGuards"
+sig = "0ced8457990dbf0c"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#createBuilder"
+sig = "b30f144948fc95e6"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#distinctOutcomes"
+sig = "45e9910bc14361a7"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#dryRunHash"
+sig = "c07f4df5b8d71395"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#flipPlacement"
+sig = "c25c01f3f521f5b6"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#goalGuardFor"
+sig = "6ea93f0a54d1e064"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#guardWord"
+sig = "76f5cb7f5f6d7cf5"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/builder.ts#solidWord"
+sig = "80674cb2cb68768b"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
@@ -1887,8 +5352,78 @@ sig = "dd4082020e29d4bb"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
+target = "src/ui/callouts.ts#AIM_WALK_COPY"
+sig = "a1dc32f50ed07c08"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/callouts.ts#PIECE_CALLOUTS"
+sig = "31392df4f594333f"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/callouts.ts#PROP_CALLOUTS"
+sig = "3ed10ed0ae833472"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/callouts.ts#SET_QUIET_FIXTURES"
+sig = "64fbf57fce506a15"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/callouts.ts#firstLesson"
+sig = "f508a849ae38d2f5"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/callouts.ts#firstSetAppearance"
+sig = "0ee22679143344fb"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/callouts.ts#firstSight"
+sig = "9370c8966fc916fa"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/errors.ts#boundaryStopped"
+sig = "5dd06480a7236eb4"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/errors.ts#show"
+sig = "eb5891526eadaa15"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
 target = "src/ui/help.ts"
 sig = "3c5a96399a09b23c"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/help.ts#HelpEntry"
+sig = "f007851428214f92"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/help.ts#HelpOptions"
+sig = "41b3433ad9a48223"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/help.ts#STILL_ANGLE"
+sig = "7d8f61532729b0dc"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/help.ts#createHelpDrawer"
+sig = "746efe015ce6e929"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/help.ts#propWord"
+sig = "4507382675aa904c"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
@@ -1897,8 +5432,28 @@ sig = "c149ff9022ddbab4"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
+target = "src/ui/home-door.ts#HomeDoorOptions"
+sig = "452e317e6c99eafa"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/home-door.ts#mountHomeDoor"
+sig = "c17938b28eaef1a9"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
 target = "src/ui/levelselect.ts"
 sig = "5978237f128276a1"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/levelselect.ts#createLevelSelect"
+sig = "1fd882aa580b2196"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/levelselect.ts#createLinesTab"
+sig = "3c5cecdc216cbfd4"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
@@ -1907,13 +5462,93 @@ sig = "e9d8f319019cbe3a"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "src/ui/result.ts"
-sig = "cd7b8d2f177f37a7"
+target = "src/ui/motion.ts#prefersReducedMotion"
+sig = "5e1dd2f1e1b3741f"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/motion.ts#reducedMotionActive"
+sig = "5c5a5b79c329bb3f"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#BADGE_ORDER"
+sig = "70644cceb997017d"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#ResultModel"
+sig = "3c976952f57d4007"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#ResultPanel"
+sig = "082dd881f9f47bff"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#createResultPanel"
+sig = "c34e0c8940d8435d"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#createRunRecorder"
+sig = "6515e22d3631988a"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#outcomeLines"
+sig = "8f8238c6a57a02cb"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#physicsNote"
+sig = "a2b12a343753e828"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#pitchOfQuat"
+sig = "f7680d45a12b4045"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#resultModel"
+sig = "c1f95aa8a16500b2"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#starRulesLine"
+sig = "58426c56216c07a3"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#tallyLines"
+sig = "7c578856c1aa7c38"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#verdictLine"
+sig = "14b221a4c54e93c7"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/result.ts#vsParLine"
+sig = "94c77281050985cc"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
 target = "src/ui/settings.ts"
 sig = "e1bff588771cda42"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/settings.ts#SaveWindow"
+sig = "6a2bb7f1586e34b7"
+
+[[bindings]]
+doc = "docs/vault/Modules/ui.md"
+target = "src/ui/settings.ts#createSaveSettings"
+sig = "0973f1ae373e9593"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
@@ -1927,313 +5562,123 @@ sig = "8cce90d8ad95a55e"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/a11y-touch.spec.ts"
-sig = "229f69d886fdc4b6"
+target = "src/world/campaign.ts#CAMPAIGN"
+sig = "7c60753dd7c2d996"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/a11y.spec.ts"
-sig = "14377d995654d9c0"
+target = "src/world/campaign.ts#CAMPAIGN_LADDER"
+sig = "7142c1df76dc4502"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/aim-depth.spec.ts"
-sig = "eeafb22c670a62b7"
+target = "src/world/campaign.ts#CampaignRoom"
+sig = "e233ea92008974b9"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/build-view.spec.ts"
-sig = "89483735cca2eb87"
+target = "src/world/campaign.ts#campaignRoomOf"
+sig = "bfbd3bc86c579a67"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/builder.spec.ts"
-sig = "bce1a05de2d8cb2c"
+target = "src/world/campaign.ts#dailyBoardId"
+sig = "a507219064e99e7f"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/camera-torture.spec.ts"
-sig = "51a7558d3b260ed0"
+target = "src/world/campaign.ts#levelUnlock"
+sig = "4130c722bb025ecc"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/campaign.spec.ts"
-sig = "ec632ace702f8f1d"
+target = "src/world/campaign.ts#nextInCampaign"
+sig = "31a941382cbcb4f9"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/chain.spec.ts"
-sig = "b4bb683eedf7ebcf"
+target = "src/world/campaign.ts#previousInCampaign"
+sig = "16963854fdc63280"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/click-place.spec.ts"
-sig = "ddbe32d0124dd69d"
+target = "src/world/level.ts#Level"
+sig = "a0f3d9be4e6b61bb"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/daily.spec.ts"
-sig = "da25df475f1f5cd7"
+target = "src/world/levels/feeltrack.level.ts#FEELTRACK"
+sig = "a12120933c72298c"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/farewell.spec.ts"
-sig = "8c3e72f7dca77458"
+target = "src/world/levels/kitchen04.level.ts"
+sig = "da875112f4171ecb"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/front-door.spec.ts"
-sig = "1f46b0d52e9d53b3"
+target = "src/world/levels/kitchen04.level.ts#parBuild"
+sig = "a669b919caa0d049"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/ghosts.spec.ts"
-sig = "9bba870284864c86"
+target = "src/world/levels/porch05.level.ts#PORCH05_ID"
+sig = "547f1a45cef23bcf"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/goal-rung.spec.ts"
-sig = "ba809542ad5229a2"
+target = "src/world/stars.ts"
+sig = "6178c7e423d10226"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/goto.ts"
-sig = "cb1fd2703c276779"
+target = "src/world/stars.ts#Par"
+sig = "fe35d5b415c37cf8"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/home-chrome.spec.ts"
-sig = "f5ab18fcc1e2337d"
+target = "src/world/stars.ts#RunResult"
+sig = "59ec33dbcd9d6f56"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/labels.spec.ts"
-sig = "c3733190fd86fe7c"
+target = "src/world/stars.ts#starGlyphs"
+sig = "29cb2f468cbcf249"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/loop.spec.ts"
-sig = "d4c50c7057aafa6c"
+target = "src/world/stars.ts#starsFor"
+sig = "1cde1fe3754ae9a3"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/p4-chrome.spec.ts"
-sig = "6f87d6d846f7d3f3"
+target = "src/world/world.ts#TrackMeshOptions"
+sig = "6a61ff5061593ba4"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/p4-words-where.spec.ts"
-sig = "a9142d1c195bf51a"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/place-honesty.spec.ts"
-sig = "c87c4b940d80f160"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/playtest-aa.spec.ts"
-sig = "79140ac7e50f0db0"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/playtest-bb.spec.ts"
-sig = "7bb52182553590b5"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/playtest-n.spec.ts"
-sig = "05468bed25ec7cd2"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/playtest-pq.spec.ts"
-sig = "6aae6aa215fbbf75"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/playtest-rs.spec.ts"
-sig = "b71c68df5d5db463"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/playtest-tu.spec.ts"
-sig = "f2bf545d550efbb9"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/playtest-y-clickdiff.spec.ts"
-sig = "d46c82ea92f7d9d6"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/program-voice.spec.ts"
-sig = "3c758e170fdc8d94"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/pullback.spec.ts"
-sig = "a819a5f4571792a7"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/result.spec.ts"
-sig = "4e829f527d320010"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/round3-verb.spec.ts"
-sig = "b16f92b50b9eb126"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/save-quarantine.spec.ts"
-sig = "17684f9bc1d1a69e"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/shell-truth.spec.ts"
-sig = "86430a422610f461"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/shell.spec.ts"
-sig = "e3af45be087e308b"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/stage6-k3-discoverability.spec.ts"
-sig = "59904e54be68ab65"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/stage6-sandboxes.spec.ts"
-sig = "4227ab4424a058d4"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/tally.spec.ts"
-sig = "8140a0b060fd81aa"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/e2e/viewport-aim.spec.ts"
-sig = "bdb97b5d8f764945"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/actionable-verb.test.ts"
-sig = "8e5f93d6aab56365"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/aim-outcomes.test.ts"
-sig = "d106187865764449"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/boot-invariants.test.ts"
-sig = "f8c688f0055fa0f4"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/boot.test.ts"
-sig = "cbe55f8def42a8c2"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/callouts.test.ts"
-sig = "12a2dc0e4e1c0edb"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/campaign.test.ts"
-sig = "ba91dc0e5796f5cd"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/chain.test.ts"
-sig = "5d041314a5ab7538"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/critique-where.test.ts"
-sig = "023fd722c2e06dca"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/farewell.test.ts"
-sig = "17ab5e19a4c746d3"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/ghost.test.ts"
-sig = "27a7413dd8be3e75"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/goal-guard.test.ts"
-sig = "2e1819c3db2b458a"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/kitchen-levels.test.ts"
-sig = "9c6d05daff1e0345"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/porch-guard.test.ts"
-sig = "299cabed4c4a66bf"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/pullback.test.ts"
-sig = "ef3ebc0593cc3556"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/result.test.ts"
-sig = "58f5fe859fa18a99"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/save.test.ts"
-sig = "12818e6463688827"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/set-wiring.test.ts"
-sig = "1c20018312f789f9"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/stars.test.ts"
-sig = "60f975ea6fcc355d"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tests/unit/tally.test.ts"
-sig = "acb752424410203e"
-
-[[bindings]]
-doc = "docs/vault/Modules/ui.md"
-target = "tools/pullback-verify.mjs"
-sig = "c9620f0f55fda987"
+target = "src/world/world.ts#WorldState"
+sig = "35da89352531a642"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "docs/vault/Modules/replay.md"
-sig = "607d9dd85f233ea3"
+target = "src/boot.ts#LADDER"
+sig = "a91a48e3dab8983b"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "scripts/gen-pars.mjs"
-sig = "8ac21bf68e36431d"
+target = "src/boot.ts#nextLevelId"
+sig = "c66d8401469070d4"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/camera/framing.ts#runStatusLine"
+sig = "1599e1bc9d8e3e37"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
@@ -2242,13 +5687,93 @@ sig = "cbba72af04a17c24"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
+target = "src/feel/feeltrack.ts#FEEL_PARAMS"
+sig = "76208fa6e38ef9e7"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
 target = "src/feel/kittrack.ts"
 sig = "23d6349a19a9619e"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "src/physics/car.ts"
-sig = "371ef988b99714db"
+target = "src/pages/runEnd.ts#RunEnd"
+sig = "b7cd2afa99018c6e"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/physics/car.ts#GripField"
+sig = "adc44745148da670"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/physics/car.ts#WheelSupport"
+sig = "3aa6e6aa47f3ee31"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/physics/car.ts#applyRollingResistance"
+sig = "b59c33fa00d832f7"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/physics/car.ts#carStep"
+sig = "16e2adcdc2f4920f"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/physics/car.ts#spawnCar"
+sig = "5552aac99ce4b450"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/physics/sim.ts#HASH_INTERVAL"
+sig = "5caf44df7f56503f"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/physics/sim.ts#initRapier"
+sig = "481f35e0e5694d53"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/physics/sim.ts#quant"
+sig = "ee7ff3769d5c9657"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/physics/sim.ts#stepWorld"
+sig = "19fef406f4c198d1"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/save/save.ts#SaveProgress"
+sig = "9e408ea8674e6e5d"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/save/save.ts#StampedMaps"
+sig = "8ce35bca31bd2269"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/save/save.ts#recordStars"
+sig = "a80b0c7c9080d8b5"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/sets/kitchen/index.ts#buildKitchenSet"
+sig = "d7bf3af788000e90"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/share/card.ts#ShareCardState"
+sig = "4936e8ae33c5d370"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/sound/voices.ts#hazard"
+sig = "e35c3747e6bf2025"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
@@ -2257,13 +5782,53 @@ sig = "b1c0158be9e7b094"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
+target = "src/track/build.ts#Build"
+sig = "7d8b455a122d4117"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/track/build.ts#PlacedPiece"
+sig = "aee9e31291de2556"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/track/build.ts#chain"
+sig = "835d9172f79d528f"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/track/build.ts#fixtureQuota"
+sig = "65b88d101870f80d"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
 target = "src/track/material.ts"
 sig = "b10082b8262b15be"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "src/ui/builder.ts"
-sig = "fef0b629649d334c"
+target = "src/track/material.ts#FIXTURE_SIGNAL"
+sig = "0979bc247eecd6a6"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/track/material.ts#TRACK_FRICTION"
+sig = "275658cfb516b2d8"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/track/snap.ts#fitSocket"
+sig = "15e649778decc54e"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/track/spline.ts#TrackSpline"
+sig = "13dae0cf60813d81"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/ui/builder.ts#blockedRimGuards"
+sig = "0ced8457990dbf0c"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
@@ -2272,8 +5837,43 @@ sig = "8cce90d8ad95a55e"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
+target = "src/world/campaign.ts#CAMPAIGN"
+sig = "7c60753dd7c2d996"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/campaign.ts#CAMPAIGN_LADDER"
+sig = "7142c1df76dc4502"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/campaign.ts#levelUnlock"
+sig = "4130c722bb025ecc"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/campaign.ts#nextInCampaign"
+sig = "31a941382cbcb4f9"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
 target = "src/world/hazards.ts"
 sig = "c574d75a051da4fc"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/hazards.ts#HazardField"
+sig = "e8b2547ae259614a"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/hazards.ts#zonesFromLevel"
+sig = "db20aa3a4b14fc53"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/house-frame.ts#HouseLayout"
+sig = "daabc92571d1dc9d"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
@@ -2282,8 +5882,33 @@ sig = "315693f4a888dff9"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
+target = "src/world/level.ts#BlockedRim"
+sig = "e63983c1f53b8588"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/level.ts#Level"
+sig = "a0f3d9be4e6b61bb"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
 target = "src/world/levels/feeltrack.level.ts"
 sig = "fb06ede3e0b45cba"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/levels/feeltrack.level.ts#LEVELS"
+sig = "9c4bf4047fb58efc"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/levels/feeltrack.level.ts#getLevel"
+sig = "e8680b13d49c09ae"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/levels/kitchen01.level.ts#KITCHEN_GAP"
+sig = "895f43722f7d48b4"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
@@ -2297,108 +5922,208 @@ sig = "1e9d20acc5da789a"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#BATH_AXIS_OFFSET"
+sig = "d5539b180ed1f874"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#BATH_ROWS"
+sig = "69a02f920dfbf63a"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#BEDROOM_ROWS"
+sig = "9e786d67e1dee63c"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#DECK_CLEARANCE"
+sig = "4a92dc103478166d"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#GARAGE_AXIS_OFFSET"
+sig = "66bf31b08611eb4d"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#GARAGE_ROWS"
+sig = "4e1797ed92cb7fb9"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#GARDEN_AXIS_OFFSET"
+sig = "cfd16de68c359be7"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#PORCH_AXIS_OFFSET"
+sig = "da56f39ce2d0fcf3"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#PORCH_ROWS"
+sig = "b5ad2d2969fa4c1b"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#STANDARD"
+sig = "f4ade495d589c8d9"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#bathroomSetPlacement"
+sig = "028e4082fb6265c9"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#bedroomSetPlacement"
+sig = "6099440270990bdb"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#garageSetPlacement"
+sig = "bf91d59bc34071e1"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#gardenSetPlacement"
+sig = "e1be15001c851b20"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#placeSet"
+sig = "2141c24a36f2cabb"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/setPlacement.ts#porchSetPlacement"
+sig = "0732235f4946c296"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
 target = "src/world/stars.ts"
 sig = "6178c7e423d10226"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "src/world/world.ts"
-sig = "bc498e41825a7292"
+target = "src/world/stars.ts#PARS"
+sig = "92ee2844a5ba33ee"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/e2e/retry-share-verify.spec.ts"
-sig = "07a16f84905678d4"
+target = "src/world/stars.ts#ParsEntry"
+sig = "5071e97e7dc3cff0"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/bathroom-levels.test.ts"
-sig = "fb8de097120a8c96"
+target = "src/world/stars.ts#RunOutcome"
+sig = "be76bcccd4112ae7"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/bedroom-levels.test.ts"
-sig = "b18d8b61f39acad7"
+target = "src/world/stars.ts#RunResult"
+sig = "59ec33dbcd9d6f56"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/campaign.test.ts"
-sig = "ba91dc0e5796f5cd"
+target = "src/world/stars.ts#parFor"
+sig = "d1e947a94beffa78"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/encore-stagger.test.ts"
-sig = "dd99ca93b3ba7b6a"
+target = "src/world/stars.ts#starGlyphs"
+sig = "29cb2f468cbcf249"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/feeltrack-level.test.ts"
-sig = "76aa13d75bc81d94"
+target = "src/world/stars.ts#starsFor"
+sig = "1cde1fe3754ae9a3"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/garage-levels.test.ts"
-sig = "3fcc1e747da70370"
+target = "src/world/world.ts#CUP_CAPTURE_FACTOR"
+sig = "75780773041ed9bf"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/garden-levels.test.ts"
-sig = "54cd7db6f57bd392"
+target = "src/world/world.ts#LauncherTrigger"
+sig = "3d287bbb38b6a833"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/house-levels.test.ts"
-sig = "5eb6323f3932e6d7"
+target = "src/world/world.ts#SLOW_AIR_SECONDS"
+sig = "342828cb89bc8508"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/juice.test.ts"
-sig = "f560623ad3d27479"
+target = "src/world/world.ts#SLOW_AIR_SPEED"
+sig = "eeb79712bc6d20a7"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/porch-guard.test.ts"
-sig = "299cabed4c4a66bf"
+target = "src/world/world.ts#SPAWN_ADVANCE"
+sig = "db2181e7cebcd3db"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/porch-levels.test.ts"
-sig = "05ccd6489c396eaa"
+target = "src/world/world.ts#STALL_SECONDS"
+sig = "3d53b8c30d70ae62"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/replay.test.ts"
-sig = "c55f143b9eaa05bc"
+target = "src/world/world.ts#STALL_SPEED"
+sig = "14cefaf196b44fa1"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/seating.test.ts"
-sig = "a0790594a77daed4"
+target = "src/world/world.ts#StepWind"
+sig = "4cfebbc1bfcc7425"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/set-wiring.test.ts"
-sig = "1c20018312f789f9"
+target = "src/world/world.ts#TRACK_GROUP"
+sig = "18ed77b300b19808"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/stars.test.ts"
-sig = "60f975ea6fcc355d"
+target = "src/world/world.ts#TrackMeshOptions"
+sig = "6a61ff5061593ba4"
 
 [[bindings]]
 doc = "docs/vault/Modules/world.md"
-target = "tests/unit/world.test.ts"
-sig = "9599dbdb90965a2b"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/world.ts#WorldOptions"
+sig = "5815890a6fa8d431"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/world.ts#WorldState"
+sig = "35da89352531a642"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/world.ts#buildTrackMeshes"
+sig = "1f2eac3b3596fa4c"
+
+[[bindings]]
+doc = "docs/vault/Modules/world.md"
+target = "src/world/world.ts#seededHash"
+sig = "45fd1df63133a559"
 
 [[bindings]]
 doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/juice/juice.ts#JuiceFeed"
+sig = "8fe92d29ea529cc8"
 
 [[bindings]]
 doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
-target = "src/pages/farewell.ts"
-sig = "158b37f69e015184"
+target = "src/pages/ghostLinks.ts#LinkRaceContext"
+sig = "f31c262db153a96c"
 
 [[bindings]]
 doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
@@ -2407,8 +6132,23 @@ sig = "86ad7571be6c9101"
 
 [[bindings]]
 doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
-target = "src/pages/share.ts"
-sig = "601501f2ac74d46d"
+target = "src/save/save.ts#freshSave"
+sig = "2d823bd5b8c4a6d7"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
+target = "src/save/save.ts#migrateBlob"
+sig = "c602de61caede58c"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
+target = "src/share/card.ts#ShareCardState"
+sig = "4936e8ae33c5d370"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
+target = "src/track/build.ts#reify"
+sig = "ccfe589a4eac8ee2"
 
 [[bindings]]
 doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
@@ -2417,18 +6157,58 @@ sig = "cec34f4bfcbe5ea5"
 
 [[bindings]]
 doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
+target = "src/ui/advice.ts#goalNounFor"
+sig = "cc3e4fce9850ad17"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
 target = "src/world/campaign.ts"
 sig = "8cce90d8ad95a55e"
 
 [[bindings]]
-doc = "docs/vault/Reference/Action Plan 2026-10-13.md"
-target = "src/pages/house.ts"
-sig = "cb18de194e6a5213"
+doc = "docs/vault/Reference/Action Plan 2026-10-09.md"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-11.md"
+target = "src/render/car-rig.ts#createCarRig"
+sig = "1fdf5d4519cbbe9a"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-11.md"
+target = "src/ui/errors.ts#boundaryStopped"
+sig = "5dd06480a7236eb4"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-12.md"
+target = "src/replay/replay.ts#TraceSample"
+sig = "21c7e58e1ff4a16f"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-12.md"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Reference/Action Plan 2026-10-13.md"
-target = "src/ui/result.ts"
-sig = "cd7b8d2f177f37a7"
+target = "src/pages/mount.ts#buildGameSet"
+sig = "4aef583219b09cd6"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-13.md"
+target = "src/pages/mount.ts#setCameraSolids"
+sig = "1b44fe43a51d952a"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-13.md"
+target = "src/render/car-rig.ts#createCarRig"
+sig = "1fdf5d4519cbbe9a"
+
+[[bindings]]
+doc = "docs/vault/Reference/Action Plan 2026-10-13.md"
+target = "src/render/tokens.ts#SET_TOKENS"
+sig = "5507dcc5934cdd04"
 
 [[bindings]]
 doc = "docs/vault/Reference/Action Plan 2026-10-13.md"
@@ -2442,6 +6222,41 @@ sig = "f82276202a825f48"
 
 [[bindings]]
 doc = "docs/vault/Reference/Canonical Cameras.md"
+target = "src/dev/cameras.ts#RENDER_DPR"
+sig = "2c8e5aaee8b1252c"
+
+[[bindings]]
+doc = "docs/vault/Reference/Canonical Cameras.md"
+target = "src/dev/cameras.ts#RENDER_HEIGHT"
+sig = "f4c9aae700d3dd39"
+
+[[bindings]]
+doc = "docs/vault/Reference/Canonical Cameras.md"
+target = "src/dev/cameras.ts#RENDER_WIDTH"
+sig = "084c4f84cf6e35d9"
+
+[[bindings]]
+doc = "docs/vault/Reference/Canonical Cameras.md"
+target = "src/dev/cameras.ts#SET_SHOTS"
+sig = "ddb5930f25cc57f3"
+
+[[bindings]]
+doc = "docs/vault/Reference/Canonical Cameras.md"
+target = "src/dev/cameras.ts#canonicalCamera"
+sig = "7703eb50bae88ccd"
+
+[[bindings]]
+doc = "docs/vault/Reference/Canonical Cameras.md"
+target = "src/dev/cameras.ts#isCanonicalShot"
+sig = "6c9231d33858ce58"
+
+[[bindings]]
+doc = "docs/vault/Reference/Canonical Cameras.md"
+target = "src/dev/scenes/kitchen-c.ts#floor"
+sig = "449c869a6c920997"
+
+[[bindings]]
+doc = "docs/vault/Reference/Canonical Cameras.md"
 target = "src/sets/bathroom/data.ts"
 sig = "bfd26cd5fd6a2a77"
 
@@ -2452,18 +6267,33 @@ sig = "c6f64cb86daf87db"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "scripts/gen-pars.mjs"
-sig = "8ac21bf68e36431d"
+target = "src/boot.ts#LADDER"
+sig = "a91a48e3dab8983b"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "scripts/porch05-order-table.mjs"
-sig = "170eb62ef3c78b6e"
+target = "src/boot.ts#initialBuild"
+sig = "f21b6296cc2e784f"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "src/boot.ts"
-sig = "c168b5a3baf18f63"
+target = "src/boot.ts#trayParityBuild"
+sig = "ff81a93b2dcf0503"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/dev/scenes/bathroom.ts#drain"
+sig = "f5f82f844241150d"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/dev/scenes/kitchen-c.ts#floor"
+sig = "449c869a6c920997"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/feel/run.ts#ROLL_COEF"
+sig = "38f885bb67c32d66"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
@@ -2472,8 +6302,308 @@ sig = "6485563f5203b12f"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "src/ui/builder.ts"
-sig = "fef0b629649d334c"
+target = "src/replay/replay.ts#ReplayResult"
+sig = "07172274c4fd7739"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/sets/bedroom/data.ts#LAMP"
+sig = "9d154956e067b093"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/sound/bus.ts#Room"
+sig = "5eba017f0ff29639"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/sound/voices.ts#splash"
+sig = "4bb0780291d78bb3"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/track/build.ts#Build"
+sig = "7d8b455a122d4117"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/ui/builder.ts#Builder"
+sig = "fc6fbeaaf87a455e"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/ui/builder.ts#BuilderElements"
+sig = "0b2dc6c5b7e52e5a"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/ui/callouts.ts#PROP_CALLOUTS"
+sig = "3ed10ed0ae833472"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/campaign.ts#CAMPAIGN"
+sig = "7c60753dd7c2d996"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/level.ts#Level"
+sig = "a0f3d9be4e6b61bb"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bathroom01.level.ts"
+sig = "c0350a92ffc31013"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bathroom01.level.ts#registerBathroom"
+sig = "19c1df4eca8d83a9"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bathroom02.level.ts"
+sig = "6a57d10650c8894f"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bathroom03.level.ts"
+sig = "7c502fe17d53b483"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bathroom04.level.ts"
+sig = "8aa2c9b7e51b10a5"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bathroom05.level.ts"
+sig = "28c9c79a3e992aa9"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bedroom01.level.ts"
+sig = "11a9f03446ece42f"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bedroom01.level.ts#registerBedroom"
+sig = "1745dc505d19825b"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bedroom02.level.ts"
+sig = "53e00d7071d4f2c0"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bedroom03.level.ts"
+sig = "0ac61532c7117c2a"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bedroom04.level.ts"
+sig = "923fa3bba4a7542e"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/bedroom05.level.ts"
+sig = "4e15437dd7ea28f2"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/feeltrack.level.ts"
+sig = "fb06ede3e0b45cba"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/feeltrack.level.ts#LEVELS"
+sig = "9c4bf4047fb58efc"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/feeltrack.level.ts#getLevel"
+sig = "e8680b13d49c09ae"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/feeltrack.level.ts#registerLevel"
+sig = "4502c19aecfa8795"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garage01.level.ts"
+sig = "6d967daae613e341"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garage01.level.ts#SHOP_GAP"
+sig = "748ab1c6384844fa"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garage01.level.ts#registerGarage"
+sig = "2ec9ce845c0b6a34"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garage02.level.ts"
+sig = "655d26e2ec32c5a4"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garage03.level.ts"
+sig = "5eabeadde0db0e4f"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garage04.level.ts"
+sig = "75abdd6e0173ccfd"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garage05.level.ts"
+sig = "35eb5abf0214d034"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garden01.level.ts"
+sig = "2b6ce57e7cdf3c0b"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garden01.level.ts#registerGarden"
+sig = "9805af60ddb67acc"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garden02.level.ts"
+sig = "788ee97ff89202fa"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garden03.level.ts"
+sig = "ea090f0a1e772637"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garden04.level.ts"
+sig = "770a1e93be788c50"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/garden05.level.ts"
+sig = "37d6815c72fd92b0"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen01.level.ts"
+sig = "98370b678f88aac8"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen01.level.ts#KITCHEN_GAP"
+sig = "895f43722f7d48b4"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen01.level.ts#KitchenLevel"
+sig = "9744cef00df5fc8e"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen02.level.ts"
+sig = "dbfd779012829819"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen03.level.ts"
+sig = "9754af97164bfada"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen04.level.ts"
+sig = "da875112f4171ecb"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen04.level.ts#wetPatch"
+sig = "baab35f673ea29f3"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen05.level.ts"
+sig = "e123971bb17db1e4"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen05.level.ts#kitchen05LastBoosterBuild"
+sig = "780445a65615aa86"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen05.level.ts#kitchen05LateBoosterBuild"
+sig = "690e0b62e6e1d8fc"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/kitchen05.level.ts#kitchen05MidBoosterBuild"
+sig = "ac74bb66fc41b456"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch01.level.ts"
+sig = "0ffdd7d2c483b4cc"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch01.level.ts#PORCH_GEOM"
+sig = "2c8df2add3cb2b10"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch01.level.ts#PORCH_SINK"
+sig = "120d338148963008"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch01.level.ts#PORCH_STEP"
+sig = "fafa9c87fd2b3613"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch01.level.ts#THRESHOLD_GAP"
+sig = "dbd7c3bed552f4fc"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch01.level.ts#porchLevel"
+sig = "8e9c2a3a798a1092"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch01.level.ts#registerPorch"
+sig = "79f0aaaa0b28332b"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch02.level.ts"
+sig = "271ce46821b86a68"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch03.level.ts"
+sig = "2aa2146d39396b5b"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch04.level.ts"
+sig = "ae00b5141dc13bf1"
+
+[[bindings]]
+doc = "docs/vault/Reference/Level Ladder.md"
+target = "src/world/levels/porch05.level.ts"
+sig = "fdf9227e66926fbc"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
@@ -2482,45 +6612,40 @@ sig = "b5ce4907f6a9074e"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "tests/e2e/porch-finale.spec.ts"
-sig = "bcf41e0fe34902d1"
+target = "src/world/setPlacement.ts#bathroomSetPlacement"
+sig = "028e4082fb6265c9"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "tests/e2e/shell.spec.ts"
-sig = "e3af45be087e308b"
+target = "src/world/setPlacement.ts#bedroomSetPlacement"
+sig = "6099440270990bdb"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "tests/e2e/stage6-sandboxes.spec.ts"
-sig = "4227ab4424a058d4"
+target = "src/world/setPlacement.ts#garageSetPlacement"
+sig = "bf91d59bc34071e1"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "tests/unit/bathroom-levels.test.ts"
-sig = "fb8de097120a8c96"
+target = "src/world/setPlacement.ts#gardenSetPlacement"
+sig = "e1be15001c851b20"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "tests/unit/bedroom-levels.test.ts"
-sig = "b18d8b61f39acad7"
+target = "src/world/setPlacement.ts#porchSetPlacement"
+sig = "0732235f4946c296"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "tests/unit/garage-levels.test.ts"
-sig = "3fcc1e747da70370"
+target = "src/world/stars.ts#ParsEntry"
+sig = "5071e97e7dc3cff0"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "tests/unit/garden-levels.test.ts"
-sig = "54cd7db6f57bd392"
+target = "src/world/world.ts#World"
+sig = "31164a9d2ebe3aca"
 
 [[bindings]]
 doc = "docs/vault/Reference/Level Ladder.md"
-target = "tests/unit/kitchen-levels.test.ts"
-sig = "9c6d05daff1e0345"
-
-[[bindings]]
-doc = "docs/vault/Reference/Level Ladder.md"
-target = "tests/unit/porch-guard.test.ts"
-sig = "299cabed4c4a66bf"
+target = "src/world/world.ts#buildTrackMeshes"
+sig = "1f2eac3b3596fa4c"

@@ -82,13 +82,13 @@ jobs:
       - run: npm run tally:sweep
       - run: npm test
       - run: npx playwright test
-      - name: Install drift + livedocs
+      - name: Install drift + asbuilt
         run: |
           curl -fsSL https://drift.fp.dev/install.sh | sh
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - uses: astral-sh/setup-uv@v5
-      - run: uv tool install livedocs
-      - run: livedocs verify --repo . --vault docs/vault
+      - run: uv tool install asbuilt
+      - run: asbuilt verify --repo . --vault docs/vault
 
   # Stage-6 determinism experiment (Final Report "next" #2): re-derive the
   # par-build hash atlas on another OS/CPU and diff it against the committed
